@@ -1,5 +1,15 @@
 # Refinement verification — 14 November 2026
 
+## Focused homepage — 16 November 2026
+- Homepage now has five main sections and three selected projects. Full project collection, watermarked certificate gallery, and background/community/current work are separate pages.
+- Availability confirmed by owner: internships and part-time roles, Sri Lanka and remote, with AI / ML and fintech role interests.
+- Added permanent-source code excerpts, behavior checks, architecture notes, and an explicit immediate-word negation limitation to the Verity case study. No personal bug-resolution story was invented.
+- Moved existing walkthrough to the Verity case study. Existing introduction, additional projects, earlier experience, and all volunteer roles remain accessible.
+- Old homepage certificate links redirect to the certificate page. Navigation, project IoT filter, preview dialog open/close, and community ordering checked in the browser.
+- At 390px, homepage, certificate gallery, source evidence, and community page showed no horizontal page overflow. Source excerpts can scroll within their code containers.
+- Local file and fragment links and unique IDs checked across all seven HTML pages; JavaScript syntax and existing lab behavior tests passed.
+- Greenhouse photos, firmware, actual hardware demonstration, and measured results are still awaiting owner-supplied evidence. Existing system overview remains labeled appropriately.
+
 ## Interactive portfolio additions
 - Review demonstrator ports Verity’s existing lexicon, immediate-word negation and sentiment thresholds. Ten edge cases matched the original Python implementation for label and positive/negative counts.
 - Node checks cover review behavior, seeded data reproducibility, train/evaluation record isolation, training-only fit, confusion-matrix arithmetic, zero-alert precision and threshold monotonicity.

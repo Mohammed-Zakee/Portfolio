@@ -1,5 +1,18 @@
 /* Portfolio interactions: progressive enhancement, no external dependencies. */
 document.addEventListener('DOMContentLoaded', () => {
+    // Keep previously shared section links useful after the homepage was shortened.
+    if (/\/(?:index\.html)?$/.test(location.pathname) || /\/Portfolio\/$/.test(location.pathname)) {
+        const moved = {
+            '#ledger': 'credentials.html#ledger',
+            '#community': 'background.html#community',
+            '#currently': 'background.html#currently',
+            '#introduction': 'background.html#introduction',
+            '#skills-evidence': 'background.html#skills-evidence',
+            '#review-lab': 'case-studies/verity.html#review-lab',
+            '#verity-walkthrough': 'case-studies/verity.html#verity-walkthrough'
+        };
+        if (moved[location.hash]) { location.replace(moved[location.hash]); return; }
+    }
     const root = document.documentElement;
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
     const themeToggle = document.getElementById('themeToggle');

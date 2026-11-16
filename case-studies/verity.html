@@ -21,6 +21,7 @@
    try{document.documentElement.dataset.theme=localStorage.getItem('portfolio_theme')||'light';}catch{}
   </script>
   <link href="../assets/portfolio-lab.css?v=20261114-labs1" rel="stylesheet"/>
+  <link href="../assets/portfolio-focus.css?v=20261116-focus1" rel="stylesheet"/>
  </head>
  <body>
   <a class="skip-link" href="#case-main">
@@ -135,6 +136,48 @@
      </p>
     </noscript>
    </section>
+   <section aria-labelledby="walkthrough-title" class="walkthrough-panel" id="verity-walkthrough">
+    <div>
+     <span class="bento-tag">
+      35 SECONDS / GUIDED PROJECT OVERVIEW
+     </span>
+     <h3 id="walkthrough-title">
+      A closer look at Verity.
+     </h3>
+     <p>
+      A captioned overview of the real interface, documented pipeline, and evidence. No simulated analysis results.
+     </p>
+     <a download="" href="../assets/verity-walkthrough.mp4">
+      Download the overview ↓
+     </a>
+    </div>
+    <div>
+     <video aria-label="35-second captioned overview of Verity" controls="" playsinline="" poster="../assets/projects/verity-live.webp" preload="none">
+      <source src="../assets/verity-walkthrough.mp4" type="video/mp4"/>
+      <track default="" kind="captions" label="English" src="../assets/verity-walkthrough.vtt" srclang="en"/>
+      Your browser cannot play this video. Use the download link or read the transcript.
+     </video>
+     <details class="video-transcript">
+      <summary>
+       Read the full transcript
+      </summary>
+      <ol>
+       <li>
+        Verity: a business review exploration project. The real public landing interface is shown.
+       </li>
+       <li>
+        A business name and location start the workflow. This overview does not run a live collection request.
+       </li>
+       <li>
+        The documented pipeline connects a Next.js interface, Flask API, Playwright collection, keyword-based analysis, and charts.
+       </li>
+       <li>
+        Eight focused sentiment checks passed. They verify basic behavior, not real-world accuracy. Read the case study for limitations and next steps.
+       </li>
+      </ol>
+     </details>
+    </div>
+   </section>
    <div class="case-layout">
     <aside aria-label="Case study contents" class="case-index">
      <a href="#problem">
@@ -151,6 +194,9 @@
      </a>
      <a href="#next">
       05 / Next steps
+     </a>
+     <a href="#engineering-evidence">
+      Code &amp; behavior checks
      </a>
     </aside>
     <div class="case-body">
@@ -323,6 +369,104 @@
         Focused behavior checks ↗
        </a>
       </div>
+     </section>
+     <section id="engineering-evidence">
+      <p class="case-eyebrow">
+       ENGINEERING EVIDENCE / CODE &amp; REPRODUCIBLE BEHAVIOR
+      </p>
+      <h2>
+       Inspect the rule. Test its boundary.
+      </h2>
+      <p>
+       This excerpt shows the original sentiment engine’s tokenization and immediate-word negation check. Source references are pinned to a repository commit so the example remains inspectable.
+      </p>
+      <div class="code-evidence">
+       <h3>
+        Why “not good” and “not very good” differ
+       </h3>
+       <pre><code>tokens = re.findall(r"\b[a-zA-Z']+\b", text.lower())
+for i, token in enumerate(tokens):
+    if i &gt; 0 and tokens[i - 1] in NEGATION_WORDS:
+        negated = True
+    else:
+        negated = False</code></pre>
+       <p>
+        Only the word immediately before a sentiment token can flip its polarity. “Not good” becomes negative, but “not very good” remains positive under these rules. That is a documented limitation of this baseline.
+       </p>
+       <a href="https://github.com/Mohammed-Zakee/Verity/blob/ac165a7f792290cd2d60ba2f3a1ad745d8f7f5fd/backend/app.py#L84" rel="noopener noreferrer" target="_blank">
+        Inspect the original Python code ↗
+       </a>
+      </div>
+      <div class="code-evidence">
+       <h3>
+        Make behavior reproducible
+       </h3>
+       <pre><code>assert.equal(sentiment('not good').label, 'Negative');
+assert.equal(sentiment('not bad').label, 'Positive');
+assert.equal(sentiment('not very good').label, 'Positive');
+// The last check records a limitation, not correct interpretation.</code></pre>
+       <p>
+        These selected checks summarize the shipped browser demo tests. The full test file also covers neutral and mixed inputs, fixed synthetic-data seeds, training isolation, metric arithmetic, and threshold behavior.
+       </p>
+       <a href="https://github.com/Mohammed-Zakee/Portfolio/blob/main/tests/portfolio-lab.test.cjs" rel="noopener noreferrer" target="_blank">
+        Read the executable checks ↗
+       </a>
+      </div>
+      <h3>
+       What the architecture separates
+      </h3>
+      <ol class="system-flow">
+       <li>
+        <span>
+         01
+        </span>
+        <h3>
+         Interface
+        </h3>
+        <p>
+         Next.js collects business and location input.
+        </p>
+       </li>
+       <li>
+        <span>
+         02
+        </span>
+        <h3>
+         Collection
+        </h3>
+        <p>
+         The Flask API coordinates the Playwright collection workflow.
+        </p>
+       </li>
+       <li>
+        <span>
+         03
+        </span>
+        <h3>
+         Analysis
+        </h3>
+        <p>
+         Keyword rules generate inspectable sentiment signals.
+        </p>
+       </li>
+       <li>
+        <span>
+         04
+        </span>
+        <h3>
+         Presentation
+        </h3>
+        <p>
+         Charts and exports organize the returned information.
+        </p>
+       </li>
+      </ol>
+      <p>
+       Separating collection from the interface makes backend availability and error handling important to the complete experience. The browser demo below isolates the analysis rules so they can be explored independently.
+      </p>
+      <p class="lab-note">
+       This is an analysis of the published implementation, rather than a claim about a particular debugging incident.
+      </p>
      </section>
      <section id="next">
       <p class="case-eyebrow">

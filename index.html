@@ -115,8 +115,9 @@
   <meta content="630" property="og:image:height"/>
   <meta content="Zakee Nowfal — AI undergraduate at SLIIT, developer and fintech professional" property="og:image:alt"/>
   <link href="assets/portfolio-lab.css?v=20261114-labs1" rel="stylesheet"/>
+  <link href="assets/portfolio-focus.css?v=20261116-focus1" rel="stylesheet"/>
  </head>
- <body>
+ <body class="homepage-focused">
   <div aria-hidden="true" class="reading-progress">
   </div>
   <button aria-label="Pause decorative animations" aria-pressed="false" class="motion-toggle" type="button">
@@ -165,7 +166,7 @@
       </a>
      </li>
      <li>
-      <a class="nav-link" href="#ledger">
+      <a class="nav-link" href="credentials.html#ledger">
        Certificates
       </a>
      </li>
@@ -238,11 +239,15 @@
       </strong>
       and Strategic Partnership Executive. I build practical AI, web, and IoT projects, with a particular interest in applying technology to fintech.
      </p>
-     <p class="role-interests">
-      <span>
-       ROLE INTERESTS
+     <p class="availability-line">
+      <span aria-hidden="true">
+       ●
       </span>
-      AI / ML · Fintech &amp; product roles
+      Seeking internships &amp; part-time roles
+      <br/>
+      <span>
+       Sri Lanka &amp; remote · AI / ML &amp; fintech
+      </span>
      </p>
      <div class="hero-actions reveal">
       <a class="btn-primary magnetic-btn" href="#contact">
@@ -471,20 +476,6 @@
       Web experiences, applied AI, and connected hardware. A selection of what I’ve been building.
      </p>
     </div>
-    <div aria-label="Filter projects" class="project-filters" role="group">
-     <button aria-pressed="true" data-filter="All" type="button">
-      All
-     </button>
-     <button aria-pressed="false" data-filter="Web development" type="button">
-      Web development
-     </button>
-     <button aria-pressed="false" data-filter="AI &amp; data" type="button">
-      AI &amp; data
-     </button>
-     <button aria-pressed="false" data-filter="IoT" type="button">
-      IoT
-     </button>
-    </div>
     <article class="work-card featured-project" data-category="AI &amp; data">
      <div class="featured-image">
       <span class="featured-kicker">
@@ -509,76 +500,24 @@
       <p>
        A solo project designed to make collecting Google Maps business information and images easier, with review analysis, charts, and exports in the codebase.
       </p>
-      <ul>
-       <li>
-        Inspect the system architecture and trade-offs.
-       </li>
-       <li>
-        Explore eight passing sentiment behavior checks.
-       </li>
-       <li>
-        See the current limitations and next steps.
-       </li>
-      </ul>
       <div class="featured-actions">
        <a class="btn-primary" href="case-studies/verity.html">
         Read the case study →
        </a>
-       <a class="btn-ghost" href="#verity-walkthrough">
-        Watch the 35-second overview ▷
-       </a>
-       <a class="btn-ghost" href="#review-lab">
+       <a class="btn-ghost" href="case-studies/verity.html#review-lab">
         Try the interactive demo →
        </a>
       </div>
+      <p class="project-contribution">
+       <strong>
+        Evidence available
+       </strong>
+       <br/>
+       Try the rule-based demo, inspect the source, and read the behavior checks and limitations.
+      </p>
      </div>
     </article>
     <div class="work-grid">
-     <article class="work-card reveal" data-category="Web development">
-      <a aria-label="Open the QDomains live interface" class="work-visual work-screenshot visual-domains" href="https://q-domains-fko5.vercel.app/" rel="noopener noreferrer" target="_blank">
-       <img alt="Actual QDomains domain and hosting prototype landing page with a wireframe globe" decoding="async" height="720" loading="lazy" src="assets/projects/qdomains-live.webp" width="1280"/>
-       <span>
-        ACTUAL LIVE INTERFACE ↗
-       </span>
-      </a>
-      <div class="work-content">
-       <div class="work-meta">
-        <span>
-         Web development
-        </span>
-        <span>
-         01
-        </span>
-       </div>
-       <h3>
-        QDomains
-       </h3>
-       <p class="work-summary">
-        A domain marketplace prototype for exploring search, pricing, and account flows.
-       </p>
-       <p class="work-detail">
-        Developed a React domain-marketplace prototype with search, pricing, and account interfaces. Domain availability is simulated; this is not a live registrar.
-       </p>
-       <p class="project-contribution">
-        <strong>
-         Solo project
-        </strong>
-        <br/>
-        I built the React marketplace prototype, including search, pricing, and account interfaces. Domain availability is simulated.
-       </p>
-       <p class="work-stack">
-        JavaScript · React · HTML
-       </p>
-       <div class="work-links">
-        <a class="project-live" href="https://q-domains-fko5.vercel.app/" rel="noopener noreferrer" target="_blank">
-         Live website ↗
-        </a>
-        <a aria-label="View QDomains source on GitHub" href="https://github.com/Mohammed-Zakee/QDomains" rel="noopener noreferrer" target="_blank">
-         GitHub ↗
-        </a>
-       </div>
-      </div>
-     </article>
      <article class="work-card reveal" data-category="Web development">
       <a aria-label="Enlarge boarding project screenshot" class="work-visual work-screenshot visual-housing" href="assets/projects/boarding-live.webp" rel="noopener noreferrer" target="_blank">
        <img alt="Boarding Solution student housing project — actual public landing interface" decoding="async" height="720" loading="lazy" src="assets/projects/boarding-live.webp" width="1280"/>
@@ -599,10 +538,7 @@
         Boarding Solution
        </h3>
        <p class="work-summary">
-        Helping students explore housing options in Sri Lanka.
-       </p>
-       <p class="work-detail">
-        A student housing platform with listing search, maps, saved properties, and dedicated dashboards.
+        A student housing platform. Listing, map, and dashboard code is linked; the public landing interface is available to explore.
        </p>
        <p class="project-contribution">
         <strong>
@@ -638,17 +574,14 @@
         Transaction Signals
        </h3>
        <p class="work-summary">
-        How many alerts are too many?
-       </p>
-       <p class="work-detail">
-        Adjust a statistical anomaly threshold and see the measured trade-off between precision, recall, and review workload.
+        Demonstrated: an adjustable baseline on 200 synthetic evaluation records, with precision, recall, and CSV export.
        </p>
        <p class="project-contribution">
         <strong>
          Portfolio experiment · Added November 2026
         </strong>
         <br/>
-        Built for this portfolio: seeded synthetic data, a transparent statistical baseline, interactive evaluation, and a downloadable test set. Not a production fraud detector.
+        Statistical baseline using entirely synthetic data.
        </p>
        <p class="work-stack">
         JavaScript · Statistical baselines · Evaluation
@@ -661,578 +594,46 @@
       </div>
      </article>
     </div>
-    <details class="archive-projects">
-     <summary>
-      Explore 3 more AI &amp; IoT projects
-      <span>
-       +
-      </span>
-     </summary>
-     <div class="work-grid">
-      <article class="work-card reveal" data-category="AI &amp; data">
-       <div aria-hidden="true" class="work-visual visual-voice">
-        <div class="mock-window">
-         <span class="mock-eyebrow">
-          VOICE → TASK
-         </span>
-         <div class="waveform">
-          <span aria-hidden="true">
-           ↗
-          </span>
-          <span aria-hidden="true">
-           ↗
-          </span>
-          <span aria-hidden="true">
-           ↗
-          </span>
-          <span aria-hidden="true">
-           ↗
-          </span>
-          <span aria-hidden="true">
-           ↗
-          </span>
-          <span aria-hidden="true">
-           ↗
-          </span>
-          <span aria-hidden="true">
-           ↗
-          </span>
-          <span aria-hidden="true">
-           ↗
-          </span>
-          <span aria-hidden="true">
-           ↗
-          </span>
-         </div>
-         <strong>
-          Say it. Plan it. Do it.
-         </strong>
-        </div>
-       </div>
-       <div class="work-content">
-        <div class="work-meta">
-         <span>
-          AI &amp; data
-         </span>
-         <span>
-          04
-         </span>
-        </div>
-        <h3>
-         Voice-to-Task
-        </h3>
-        <p class="work-summary">
-         From a spoken thought to an actionable reminder.
-        </p>
-        <p class="work-detail">
-         Developed an AI-powered application integrating speech-to-text, task and time extraction, reminders, and calendar functionality.
-        </p>
-        <p class="project-contribution">
-         <strong>
-          Solo project
-         </strong>
-         <br/>
-         I built the application connecting speech-to-text, task and time extraction, reminders, and calendar functionality.
-        </p>
-        <p class="work-stack">
-         Speech-to-text · AI · Calendars
-        </p>
-        <div class="work-links">
-         <a href="CV%20Official%202026.pdf" rel="noopener noreferrer" target="_blank">
-          Details in my CV ↗
-         </a>
-        </div>
-       </div>
-      </article>
-      <article class="work-card reveal" data-category="IoT">
-       <div aria-hidden="true" class="work-visual visual-greenhouse">
-        <div class="mock-window">
-         <span class="mock-eyebrow">
-          CONNECTED GREENHOUSE
-         </span>
-         <div class="plant-icon">
-          ♧
-         </div>
-         <div class="mock-tags">
-          <span>
-           Moisture
-          </span>
-          <span>
-           Light
-          </span>
-          <span>
-           Temperature
-          </span>
-         </div>
-        </div>
-       </div>
-       <div class="work-content">
-        <div class="work-meta">
-         <span>
-          IoT
-         </span>
-         <span>
-          05
-         </span>
-        </div>
-        <h3>
-         Smart Greenhouse
-        </h3>
-        <p class="work-summary">
-         Sensor data that drives automated growing conditions.
-        </p>
-        <p class="work-detail">
-         Team project: used an ESP32 with DHT22, LDR, soil-moisture, and ultrasonic sensors to automate a water pump, fan, and lighting.
-        </p>
-        <p class="project-contribution">
-         <strong>
-          Team project · Team leader
-         </strong>
-         <br/>
-         I led the team, coordinated the hardware setup, and monitored the greenhouse sensors. Together we developed the ESP32-based automation system.
-        </p>
-        <p class="work-stack">
-         ESP32 · Sensors · Automation
-        </p>
-        <div class="work-links">
-         <a class="case-link" href="case-studies/smart-greenhouse.html">
-          Read case study →
-         </a>
-         <a href="CV%20Official%202026.pdf" rel="noopener noreferrer" target="_blank">
-          Details in my CV ↗
-         </a>
-        </div>
-       </div>
-      </article>
-      <article class="work-card reveal" data-category="AI &amp; data">
-       <div aria-hidden="true" class="work-visual visual-health">
-        <div class="mock-window">
-         <span class="mock-eyebrow">
-          DENTAI / CONNECTED CARE
-         </span>
-         <div class="care-nodes">
-          <span>
-           Patients
-          </span>
-          <b>
-           +
-          </b>
-          <span>
-           Doctors
-          </span>
-         </div>
-         <strong>
-          Better connected.
-         </strong>
-        </div>
-       </div>
-       <div class="work-content">
-        <div class="work-meta">
-         <span>
-          AI &amp; data
-         </span>
-         <span>
-          06
-         </span>
-        </div>
-        <h3>
-         DentAI
-        </h3>
-        <p class="work-summary">
-         Bringing healthcare participants into one digital system.
-        </p>
-        <p class="work-detail">
-         Worked on an AI and healthcare-oriented platform connecting patients, doctors, administrators, and pharmacies.
-        </p>
-        <p class="project-contribution">
-         <strong>
-          Solo project
-         </strong>
-         <br/>
-         I built the healthcare-oriented platform connecting patients, doctors, administrators, and pharmacies.
-        </p>
-        <p class="work-stack">
-         AI · Healthcare · Platform design
-        </p>
-        <div class="work-links">
-         <a href="CV%20Official%202026.pdf" rel="noopener noreferrer" target="_blank">
-          Details in my CV ↗
-         </a>
-        </div>
-       </div>
-      </article>
-     </div>
-    </details>
-    <p class="visual-note">
-     Verity, QDomains, and Boarding Solution show real public interfaces. Other project illustrations are conceptual.
-    </p>
-    <section aria-labelledby="review-lab-title" class="lab-panel" id="review-lab">
-     <span class="lab-tag">
-      TRY THE LOGIC / NO SIGN-IN
-     </span>
-     <h2 class="lab-heading" id="review-lab-title">
-      A review. A result. A reason.
-     </h2>
-     <div class="lab-grid">
-      <div>
-       <p>
-        Try Verity’s explainable sentiment baseline. Paste a review, or load four fictional examples to see where simple rules help—and where they fall short.
-       </p>
-       <form id="review-demo">
-        <label for="review-input">
-         Review text · one review per line
-        </label>
-        <textarea aria-describedby="review-help" id="review-input" maxlength="6000" placeholder="Friendly staff and delicious food." rows="6"></textarea>
-        <p class="lab-note" id="review-help">
-         Up to 12 reviews. Text stays in this browser; nothing is collected or sent to an AI service.
-        </p>
-        <div class="lab-actions">
-         <button class="lab-primary" type="submit">
-          Analyze reviews →
-         </button>
-         <button id="review-sample" type="button">
-          Load fictional samples
-         </button>
-        </div>
-       </form>
-       <p class="lab-note">
-        This browser port uses Verity’s word lists, immediate-word negation, and sentiment thresholds. It does not scrape Google Maps or run a contextual language model. Sarcasm and multilingual text can be misread.
-       </p>
-       <a href="https://github.com/Mohammed-Zakee/Verity/blob/main/backend/app.py" rel="noopener noreferrer" target="_blank">
-        Inspect the original Python implementation ↗
-       </a>
-      </div>
-      <div aria-live="polite" class="lab-output" id="review-output" role="status">
-       <p>
-        Results and matched words will appear here. Try the sample’s sarcastic final review and inspect the limitation yourself.
-       </p>
-      </div>
-     </div>
-     <noscript>
-      <p>
-       This optional demo needs JavaScript. The case study and source remain available without it.
-      </p>
-     </noscript>
-    </section>
-    <section aria-labelledby="walkthrough-title" class="walkthrough-panel" id="verity-walkthrough">
-     <div>
-      <span class="bento-tag">
-       35 SECONDS / GUIDED PROJECT OVERVIEW
-      </span>
-      <h3 id="walkthrough-title">
-       A closer look at Verity.
-      </h3>
-      <p>
-       A captioned overview of the real interface, documented pipeline, and evidence. No simulated analysis results.
-      </p>
-      <a download="" href="assets/verity-walkthrough.mp4">
-       Download the overview ↓
-      </a>
-     </div>
-     <div>
-      <video aria-label="35-second captioned overview of Verity" controls="" playsinline="" poster="assets/projects/verity-live.webp" preload="none">
-       <source src="assets/verity-walkthrough.mp4" type="video/mp4"/>
-       <track default="" kind="captions" label="English" src="assets/verity-walkthrough.vtt" srclang="en"/>
-       Your browser cannot play this video. Use the download link or read the transcript.
-      </video>
-      <details class="video-transcript">
-       <summary>
-        Read the full transcript
-       </summary>
-       <ol>
-        <li>
-         Verity: a business review exploration project. The real public landing interface is shown.
-        </li>
-        <li>
-         A business name and location start the workflow. This overview does not run a live collection request.
-        </li>
-        <li>
-         The documented pipeline connects a Next.js interface, Flask API, Playwright collection, keyword-based analysis, and charts.
-        </li>
-        <li>
-         Eight focused sentiment checks passed. They verify basic behavior, not real-world accuracy. Read the case study for limitations and next steps.
-        </li>
-       </ol>
-      </details>
-     </div>
-    </section>
-    <aside class="achievement-note">
-     <span>
-      TEAM ACHIEVEMENT
-     </span>
-     <p>
-      NetRunners — victories at Intellicon ’25 and the Microsoft Mini Hackathon.
-     </p>
-     <a href="CV%20Official%202026.pdf" rel="noopener noreferrer" target="_blank">
-      View CV ↗
+    <div class="focus-links">
+     <a href="projects.html">
+      All projects &amp; source links →
      </a>
-    </aside>
-    <details class="more-projects">
-     <summary>
-      More projects &amp; achievements
-      <span>
-       +
-      </span>
-     </summary>
-     <div class="more-projects-grid">
-      <article>
-       <h3>
-        OrantaHolidays
-       </h3>
-       <p>
-        Developed and deployed a travel website using HTML, CSS, and JavaScript; learned cPanel hosting and deployment from scratch.
-       </p>
-      </article>
-      <article>
-       <h3>
-        NetRunners
-       </h3>
-       <p>
-        Part of the team that secured victories at Intellicon ’25 and the Microsoft Mini Hackathon.
-       </p>
-      </article>
-      <article>
-       <h3>
-        MindMate
-       </h3>
-       <p>
-        A student wellness and academic planning project.
-       </p>
-       <a href="https://github.com/Mohammed-Zakee/MindMate" rel="noopener noreferrer" target="_blank">
-        View repository ↗
-       </a>
-      </article>
-      <article>
-       <h3>
-        University web applications
-       </h3>
-       <p>
-        Additional public repositories covering car rental and hotel reservations.
-       </p>
-       <a href="https://github.com/Mohammed-Zakee/Project-Phoenix" rel="noopener noreferrer" target="_blank">
-        Project Phoenix ↗
-       </a>
-       <br/>
-       <a href="https://github.com/Mohammed-Zakee/Golden-Palm-Hotel-Reservation-System" rel="noopener noreferrer" target="_blank">
-        Golden Palm Hotel ↗
-       </a>
-      </article>
-     </div>
-    </details>
+     <a href="case-studies/verity.html#engineering-evidence">
+      Inspect code &amp; behavior checks →
+     </a>
+    </div>
    </section>
    <!-- 02. ABOUT & BENTO GRID SECTION -->
-   <section aria-labelledby="intro-title" class="section intro-section" id="introduction">
-    <div class="section-label">
-     40 SECONDS / MEET ZAKEE
-    </div>
-    <div class="lab-grid">
-     <div>
-      <h2 class="section-title" id="intro-title">
-       The person behind the projects.
-      </h2>
-      <p>
-       A captioned introduction to my interests, work, and the opportunities I’m looking for.
-      </p>
-      <p class="lab-note">
-       A visual introduction using my portrait and actual project interfaces. No autoplay.
-      </p>
-      <a class="volunteer-proof" download="" href="assets/zakee-introduction.mp4">
-       Download introduction ↓
-      </a>
-     </div>
-     <div>
-      <video aria-label="40-second captioned introduction to Zakee Nowfal" class="intro-video" controls="" playsinline="" poster="assets/zakee-nowfal-social-preview.jpg" preload="none">
-       <source src="assets/zakee-introduction.mp4" type="video/mp4"/>
-       <track kind="captions" label="English" src="assets/zakee-introduction.vtt" srclang="en"/>
-       Read the introduction transcript below.
-      </video>
-      <details class="video-transcript">
-       <summary>
-        Read the introduction transcript
-       </summary>
-       <p>
-        I’m Zakee Nowfal, also known as Mohammed Zakee, an Artificial Intelligence undergraduate at SLIIT in Sri Lanka.
-       </p>
-       <p>
-        My interests connect AI, software development, fintech, and working with people.
-       </p>
-       <p>
-        Verity is my solo project for making Google Maps business information and image collection easier, with a review-analysis workflow.
-       </p>
-       <p>
-        For Smart Greenhouse, I led the team, coordinated the hardware, and monitored sensors in our ESP32-based automation system.
-       </p>
-       <p>
-        I’m interested in AI / ML and fintech opportunities. Explore my case studies and get in touch.
-       </p>
-      </details>
-     </div>
-    </div>
-   </section>
    <section class="section" id="about">
-    <div class="section-label reveal">
+    <div class="section-label">
      02 / ABOUT
     </div>
-    <h2 class="section-title reveal">
-     About
-     <span class="text-accent-gold">
-      Me
-     </span>
-    </h2>
-    <article class="education-strip reveal">
-     <span class="bento-tag">
-      EDUCATION
-     </span>
-     <h3>
-      BSc (Hons) in Information Technology
-     </h3>
-     <p>
-      Specializing in Artificial Intelligence · SLIIT · Year 3, Semester 1
-     </p>
-     <p class="education-secondary">
-      Previously: Sri Lankan International School Jeddah, Saudi Arabia · High school completed
-     </p>
-    </article>
-    <!-- Glassmorphism Bento Grid -->
-    <div class="bento-grid">
-     <!-- Story Card (Span 2x2) -->
-     <div class="bento-card bento-bio reveal">
-      <div class="card-num">
-       01
-      </div>
-      <div class="bento-header">
-       <span class="bento-tag">
-        // THE BRIEF
-       </span>
-       <h3>
-        A little about me
-       </h3>
-      </div>
-      <p class="bio-text">
-       I am
-       <strong>
-        Mohammed Zakee
-       </strong>
-       (also known as Zakee Nowfal) — an Artificial Intelligence undergraduate at
-       <strong>
-        SLIIT Malabe
-       </strong>
-       , Sri Lanka. I bridge the worlds of technology, finance,
-                        and community leadership. From strategising fintech partnerships to leading global events,
-                        I enjoy turning ideas into working products, learning new tools, and helping teams deliver together.
-      </p>
-      <p class="about-languages">
-       Based in Sri Lanka · English, Sinhala, Tamil &amp; Arabic
-      </p>
-     </div>
-     <!-- Grayscale-to-Color Portrait Image Card -->
-     <!-- Stats 1: Fintech Roles -->
-     <!-- Stats 2: Volunteer Roles -->
-     <!-- Stats 3: Certifications -->
-     <!-- Location & Clock Card -->
-     <!-- Multilingual Languages Card -->
-     <!-- Tech Stack tags bento -->
-     <div class="bento-card bento-tech-cloud reveal">
-      <div class="card-num">
-       08
-      </div>
-      <div class="bento-header">
-       <span class="bento-tag">
-        // CAPABILITIES
-       </span>
-       <h3>
-        Core Tech Stack
-       </h3>
-      </div>
-      <div class="bento-stack-groups">
-       <div class="bento-stack-group">
-        <span class="stack-group-title">
-         Languages //
-        </span>
-        <div class="stack-chips">
-         <span class="stack-chip">
-          Python
-         </span>
-         <span class="stack-chip">
-          JavaScript
-         </span>
-         <span class="stack-chip">
-          Java
-         </span>
-         <span class="stack-chip">
-          SQL
-         </span>
-         <span class="stack-chip">
-          C++
-         </span>
-        </div>
-       </div>
-       <div class="bento-stack-group" style="margin-top: 1rem;">
-        <span class="stack-group-title">
-         Systems &amp; Libraries //
-        </span>
-        <div class="stack-chips">
-         <span class="stack-chip">
-          React.js
-         </span>
-         <span class="stack-chip">
-          Node.js / Express
-         </span>
-         <span class="stack-chip">
-          AWS Cloud
-         </span>
-         <span class="stack-chip">
-          MongoDB / MySQL
-         </span>
-        </div>
-       </div>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section class="section" id="skills-evidence">
-    <div class="section-label">
-     SKILLS / WITH SOMETHING TO SHOW
-    </div>
     <h2 class="section-title">
-     Explore the
-     <span class="text-accent-gold">
-      evidence.
-     </span>
+     Technology, with a people-first approach.
     </h2>
-    <div class="skill-evidence-grid">
-     <a href="case-studies/verity.html">
-      <span>
-       PYTHON &amp; NLP
-      </span>
-      <h3>
-       Review analysis with Verity ↗
-      </h3>
-      <p>
-       Inspect the pipeline, trade-offs, and eight focused behavior checks.
-      </p>
+    <p class="focus-bio">
+     I’m Mohammed Zakee, also known as Zakee Nowfal—an Artificial Intelligence undergraduate at SLIIT, a developer, and a fintech professional. I build practical software and enjoy connecting technical work with people and business needs.
+    </p>
+    <div class="focus-chips">
+     <span>
+      SLIIT · BSc (Hons) IT, specializing in AI
+     </span>
+     <span>
+      Python · JavaScript · React · SQL
+     </span>
+     <span>
+      Based in Sri Lanka
+     </span>
+    </div>
+    <div class="focus-links">
+     <a href="background.html#introduction">
+      Watch my 40-second introduction →
      </a>
-     <a href="https://github.com/Mohammed-Zakee/boarding-solution" rel="noopener noreferrer" target="_blank">
-      <span>
-       WEB APPLICATIONS
-      </span>
-      <h3>
-       Student housing interfaces ↗
-      </h3>
-      <p>
-       Explore the Next.js application and its listing, map, and dashboard components.
-      </p>
+     <a href="background.html#community">
+      Community &amp; leadership →
      </a>
-     <a href="case-studies/smart-greenhouse.html">
-      <span>
-       HARDWARE &amp; AUTOMATION
-      </span>
-      <h3>
-       Smart Greenhouse system ↗
-      </h3>
-      <p>
-       See the documented sensor and control scope, plus the next validation steps.
-      </p>
+     <a href="credentials.html#ledger">
+      Explore 14 certificates →
      </a>
     </div>
    </section>
@@ -1324,669 +725,18 @@
       </div>
      </article>
     </div>
-    <details class="section-details">
-     <summary>
-      Earlier experience
-      <span>
-       +
-      </span>
-     </summary>
-     <div class="timeline">
-      <article class="timeline-item reveal">
-       <div class="timeline-marker">
-        <div class="timeline-dot">
-        </div>
-       </div>
-       <div class="timeline-card glass-card">
-        <div class="timeline-header">
-         <span class="timeline-dates">
-          AUG 2025 — NOV 2025
-         </span>
-         <span class="timeline-status-badge completed">
-          COMPLETED
-         </span>
-        </div>
-        <h3 class="timeline-role">
-         Project Lead — Singapore Fintech Festival
-        </h3>
-        <h4 class="timeline-org">
-         Fintech Digital Pvt Ltd
-        </h4>
-        <p class="timeline-desc">
-         Project leadership for the Singapore Fintech Festival, combining team coordination with exposure to the fintech ecosystem.
-        </p>
-       </div>
-      </article>
-      <article class="timeline-item reveal">
-       <div class="timeline-marker">
-        <div class="timeline-dot">
-        </div>
-       </div>
-       <div class="timeline-card glass-card">
-        <div class="timeline-header">
-         <span class="timeline-dates">
-          MAY 2025 — NOV 2025
-         </span>
-         <span class="timeline-status-badge completed">
-          COMPLETED
-         </span>
-        </div>
-        <h3 class="timeline-role">
-         Seasonal Exam Invigilator
-        </h3>
-        <h4 class="timeline-org">
-         British Council
-        </h4>
-        <p class="timeline-desc">
-         Experience in a structured examination environment, with a focus on responsibility, attention to detail, and professional conduct.
-        </p>
-       </div>
-      </article>
-     </div>
-    </details>
+    <div class="focus-links">
+     <a href="background.html#earlier-experience">
+      Earlier experience →
+     </a>
+    </div>
    </section>
    <!-- 05. CERTIFICATIONS LEDGER SECTION -->
-   <section class="section" id="ledger">
-    <div class="section-label reveal">
-     04 / LEARNING, WITH PROOF
-    </div>
-    <div class="section-heading">
-     <h2 class="section-title reveal">
-      Curiosity.
-      <br/>
-      <span class="text-accent-gold">
-       Backed by credentials.
-      </span>
-     </h2>
-     <p>
-      14 distinct course and leadership certificates. Explore watermarked previews and issuer verification links where available. Original documents are shared privately.
-     </p>
-    </div>
-    <div aria-label="Filter certificates" class="certificate-filters" role="group">
-     <button aria-pressed="true" data-certificate-filter="All" type="button">
-      All
-      <span>
-       14
-      </span>
-     </button>
-     <button aria-pressed="false" data-certificate-filter="AI / ML" type="button">
-      AI / ML
-     </button>
-     <button aria-pressed="false" data-certificate-filter="Cloud &amp; web" type="button">
-      Cloud &amp; web
-     </button>
-     <button aria-pressed="false" data-certificate-filter="Leadership" type="button">
-      Leadership
-     </button>
-    </div>
-    <div class="certificate-strip-controls" hidden="">
-     <button aria-pressed="false" id="certificate-strip-pause" type="button">
-      Pause strip Ⅱ
-     </button>
-     <button aria-pressed="false" id="certificate-view-toggle" type="button">
-      Browse as grid
-     </button>
-    </div>
-    <div class="certificate-viewport">
-     <div class="certificate-track">
-      <div class="certificate-group certificate-grid">
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked AI/ML Engineer — Stage 1 preview" class="certificate-thumbnail" href="assets/certificates/sliit-aiml-stage-1.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="AI/ML Engineer — Stage 1 certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/sliit-aiml-stage-1-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          SLIIT
-         </p>
-         <h3>
-          <a href="assets/certificates/sliit-aiml-stage-1.webp" rel="noopener noreferrer" target="_blank">
-           AI/ML Engineer — Stage 1
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="sliit-aiml-stage-1" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked AI/ML Engineer — Stage 2 preview" class="certificate-thumbnail" href="assets/certificates/sliit-aiml-stage-2.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="AI/ML Engineer — Stage 2 certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/sliit-aiml-stage-2-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          SLIIT
-         </p>
-         <h3>
-          <a href="assets/certificates/sliit-aiml-stage-2.webp" rel="noopener noreferrer" target="_blank">
-           AI/ML Engineer — Stage 2
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="sliit-aiml-stage-2" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked Introduction to Generative AI preview" class="certificate-thumbnail" href="assets/certificates/google-generative-ai.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="Introduction to Generative AI certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/google-generative-ai-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          Google Cloud / Coursera
-         </p>
-         <h3>
-          <a href="assets/certificates/google-generative-ai.webp" rel="noopener noreferrer" target="_blank">
-           Introduction to Generative AI
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="google-generative-ai" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-          <a href="https://coursera.org/verify/BWWCF2AD8BS8" rel="noopener noreferrer" target="_blank">
-           Issuer verification ↗
-          </a>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked AI for Data Analysis preview" class="certificate-thumbnail" href="assets/certificates/google-data-analysis.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="AI for Data Analysis certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/google-data-analysis-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          Google / Coursera
-         </p>
-         <h3>
-          <a href="assets/certificates/google-data-analysis.webp" rel="noopener noreferrer" target="_blank">
-           AI for Data Analysis
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="google-data-analysis" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-          <a href="https://coursera.org/verify/QKGVVQZO3EIF" rel="noopener noreferrer" target="_blank">
-           Issuer verification ↗
-          </a>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked AI for Content Creation preview" class="certificate-thumbnail" href="assets/certificates/google-content-creation.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="AI for Content Creation certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/google-content-creation-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          Google / Coursera
-         </p>
-         <h3>
-          <a href="assets/certificates/google-content-creation.webp" rel="noopener noreferrer" target="_blank">
-           AI for Content Creation
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="google-content-creation" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-          <a href="https://coursera.org/verify/N46WZHZWA8CY" rel="noopener noreferrer" target="_blank">
-           Issuer verification ↗
-          </a>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked GenAI Powered Data Analytics Job Simulation preview" class="certificate-thumbnail" href="assets/certificates/tata-genai-analytics.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="GenAI Powered Data Analytics Job Simulation certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/tata-genai-analytics-thumb.webp" width="440"/>
-         <span>
-          Job simulation
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          Tata / Forage
-         </p>
-         <h3>
-          <a href="assets/certificates/tata-genai-analytics.webp" rel="noopener noreferrer" target="_blank">
-           GenAI Powered Data Analytics Job Simulation
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="tata-genai-analytics" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked Introduction to Generative AI — Art of the Possible preview" class="certificate-thumbnail" href="assets/certificates/aws-generative-ai.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="Introduction to Generative AI — Art of the Possible certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/aws-generative-ai-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          AWS Training &amp; Certification
-         </p>
-         <h3>
-          <a href="assets/certificates/aws-generative-ai.webp" rel="noopener noreferrer" target="_blank">
-           Introduction to Generative AI — Art of the Possible
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="aws-generative-ai" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="Cloud &amp; web">
-        <a aria-label="View watermarked AWS Foundations: Getting Started with the AWS Cloud Essentials preview" class="certificate-thumbnail" href="assets/certificates/aws-cloud-essentials.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="AWS Foundations: Getting Started with the AWS Cloud Essentials certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/aws-cloud-essentials-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          AWS Training &amp; Certification
-         </p>
-         <h3>
-          <a href="assets/certificates/aws-cloud-essentials.webp" rel="noopener noreferrer" target="_blank">
-           AWS Foundations: Getting Started with the AWS Cloud Essentials
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="aws-cloud-essentials" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked AI for Business Professionals preview" class="certificate-thumbnail" href="assets/certificates/hp-ai-business.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="AI for Business Professionals certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/hp-ai-business-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          HP LIFE
-         </p>
-         <h3>
-          <a href="assets/certificates/hp-ai-business.webp" rel="noopener noreferrer" target="_blank">
-           AI for Business Professionals
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="hp-ai-business" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked Critical Thinking in the AI Era preview" class="certificate-thumbnail" href="assets/certificates/hp-critical-thinking.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="Critical Thinking in the AI Era certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/hp-critical-thinking-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          HP LIFE
-         </p>
-         <h3>
-          <a href="assets/certificates/hp-critical-thinking.webp" rel="noopener noreferrer" target="_blank">
-           Critical Thinking in the AI Era
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="hp-critical-thinking" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="AI / ML">
-        <a aria-label="View watermarked AI Awareness for Safety Professionals preview" class="certificate-thumbnail" href="assets/certificates/alison-ai-safety.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="AI Awareness for Safety Professionals certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/alison-ai-safety-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          Alison
-         </p>
-         <h3>
-          <a href="assets/certificates/alison-ai-safety.webp" rel="noopener noreferrer" target="_blank">
-           AI Awareness for Safety Professionals
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="alison-ai-safety" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-          <a href="https://alison.com/verify/11d4d2c047" rel="noopener noreferrer" target="_blank">
-           Issuer verification ↗
-          </a>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="Cloud &amp; web">
-        <a aria-label="View watermarked Python for Beginners preview" class="certificate-thumbnail" href="assets/certificates/uom-python.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="Python for Beginners certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/uom-python-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          University of Moratuwa
-         </p>
-         <h3>
-          <a href="assets/certificates/uom-python.webp" rel="noopener noreferrer" target="_blank">
-           Python for Beginners
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="uom-python" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="Cloud &amp; web">
-        <a aria-label="View watermarked Web Design for Beginners preview" class="certificate-thumbnail" href="assets/certificates/uom-web-design.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="Web Design for Beginners certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/uom-web-design-thumb.webp" width="440"/>
-         <span>
-          Course completion
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          University of Moratuwa
-         </p>
-         <h3>
-          <a href="assets/certificates/uom-web-design.webp" rel="noopener noreferrer" target="_blank">
-           Web Design for Beginners
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="uom-web-design" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-       <article class="certificate-card reveal" data-certificate-category="Leadership">
-        <a aria-label="View watermarked LeadSpring — Logistic Team Leader preview" class="certificate-thumbnail" href="assets/certificates/leadspring-logistics.webp" rel="noopener noreferrer" target="_blank">
-         <img alt="LeadSpring — Logistic Team Leader certificate awarded to Mohammed Zakee" decoding="async" height="310" loading="lazy" src="assets/certificates/leadspring-logistics-thumb.webp" width="440"/>
-         <span>
-          Appreciation
-         </span>
-        </a>
-        <div class="certificate-copy">
-         <p>
-          IEEE IAS / PES, SLIIT
-         </p>
-         <h3>
-          <a href="assets/certificates/leadspring-logistics.webp" rel="noopener noreferrer" target="_blank">
-           LeadSpring — Logistic Team Leader
-          </a>
-         </h3>
-         <div class="certificate-actions">
-          <button aria-haspopup="dialog" data-certificate-preview="leadspring-logistics" hidden="" type="button">
-           Preview certificate ↗
-          </button>
-         </div>
-        </div>
-       </article>
-      </div>
-     </div>
-    </div>
-    <p class="certificate-footnote">
-     These watermarks are part of the preview images. Course completions, a job simulation, and leadership appreciation are labeled separately; duplicate copies are counted once. Original PDFs remain private.
-    </p>
-   </section>
    <!-- 06. COMMUNITY & SOCIAL ENGAGEMENTS -->
-   <section class="section" id="community">
-    <div class="section-label reveal">
-     05 / COMMUNITY
-    </div>
-    <div class="section-heading">
-     <h2 class="section-title reveal">
-      Volunteering &amp;
-      <br/>
-      <span class="text-accent-gold">
-       leadership.
-      </span>
-     </h2>
-     <p>
-      Contributing to campus life, supporting technical communities, and taking part in wider volunteer initiatives.
-     </p>
-    </div>
-    <div class="volunteer-grid">
-     <article class="volunteer-card reveal">
-      <div class="volunteer-top">
-       <span>
-        CAMPUS LIFE
-       </span>
-       <span>
-        01
-       </span>
-      </div>
-      <h3>
-       SIS
-      </h3>
-      <p class="volunteer-organisation">
-       Student Interactive Society
-      </p>
-      <p class="volunteer-role">
-       Volunteer &amp; event crew
-      </p>
-      <ul>
-       <li>
-        Euphoria 2025 — Crew
-       </li>
-       <li>
-        ODYSSEY 2024 — Official
-       </li>
-       <li>
-        Student Interactive Society volunteer
-       </li>
-      </ul>
-     </article>
-     <article class="volunteer-card reveal">
-      <div class="volunteer-top">
-       <span>
-        STUDENT COMMUNITY
-       </span>
-       <span>
-        02
-       </span>
-      </div>
-      <h3>
-       FCSC
-      </h3>
-      <p class="volunteer-organisation">
-       Faculty of Computing Student Community
-      </p>
-      <p class="volunteer-role">
-       Committee member
-      </p>
-      <ul>
-       <li>
-        Wiramaya 2026 — Official
-       </li>
-       <li>
-        Blood Donation 2026 — Official
-       </li>
-       <li>
-        Wasantha Muduwora 2026 — Crew
-       </li>
-       <li>
-        SLIIT Bash 2026 — Volunteer
-       </li>
-      </ul>
-     </article>
-     <article class="volunteer-card volunteer-ieee reveal">
-      <div class="volunteer-top">
-       <span>
-        TECHNICAL LEADERSHIP
-       </span>
-       <span>
-        03
-       </span>
-      </div>
-      <h3>
-       IEEE SLIIT
-      </h3>
-      <p class="volunteer-organisation">
-       IEEE Student Branch of SLIIT
-      </p>
-      <p class="volunteer-role">
-       Assistant Treasurer · 2026/27
-      </p>
-      <ul>
-       <li>
-        TransitionX 2026 — Finance Lead
-       </li>
-       <li>
-        LeadSpring 2025 — Logistics Lead
-       </li>
-       <li>
-        CellSpell 2025 — Program Co-Lead
-       </li>
-       <li>
-        RoboMesh 2025 — Finance Team Member
-       </li>
-      </ul>
-      <a class="volunteer-proof" href="assets/certificates/leadspring-logistics.webp" rel="noopener noreferrer" target="_blank">
-       View leadership certificate ↗
-      </a>
-     </article>
-     <article class="volunteer-card volunteer-supporting reveal">
-      <div class="volunteer-top">
-       <span>
-        SUSTAINABILITY
-       </span>
-       <span>
-        04
-       </span>
-      </div>
-      <h3>
-       SDG Sprints 2026
-      </h3>
-      <p class="volunteer-role">
-       University Ambassador
-      </p>
-      <p class="volunteer-description">
-       Representing the university as an ambassador for SDG Sprints 2026.
-      </p>
-     </article>
-     <article class="volunteer-card volunteer-supporting reveal">
-      <div class="volunteer-top">
-       <span>
-        GLOBAL INITIATIVES
-       </span>
-       <span>
-        05
-       </span>
-      </div>
-      <h3>
-       United Nations
-      </h3>
-      <p class="volunteer-role">
-       Online Volunteer
-      </p>
-      <p class="volunteer-description">
-       United Nations volunteer experience alongside university and community commitments.
-      </p>
-     </article>
-    </div>
-   </section>
    <!-- 07. CONTACT SECTION -->
-   <section aria-labelledby="currently-title" class="section" id="currently">
-    <div class="section-label">
-     IN PROGRESS / UPDATED 14 NOVEMBER 2026
-    </div>
-    <h2 class="section-title" id="currently-title">
-     Building. Testing. Learning.
-    </h2>
-    <p class="lab-note">
-     A snapshot of what this portfolio now explores, with clear next steps.
-    </p>
-    <div class="current-grid">
-     <article>
-      <span class="lab-tag">
-       EXPLAINABLE AI
-      </span>
-      <h3>
-       Beyond a sentiment label.
-      </h3>
-      <p>
-       A browser demo of Verity’s baseline, with word-level evidence. Next: compare against labeled real-world reviews.
-      </p>
-      <a href="#review-lab">
-       Try the review lab →
-      </a>
-     </article>
-     <article>
-      <span class="lab-tag">
-       AI × FINTECH
-      </span>
-      <h3>
-       The cost of an alert.
-      </h3>
-      <p>
-       A reproducible synthetic-data experiment exploring the balance between missed anomalies and unnecessary alerts.
-      </p>
-      <a href="case-studies/transaction-signals.html">
-       Explore the experiment →
-      </a>
-     </article>
-     <article>
-      <span class="lab-tag">
-       OPEN TO OPPORTUNITIES
-      </span>
-      <h3>
-       From prototype to practice.
-      </h3>
-      <p>
-       Interested in AI / ML and fintech roles where I can build useful systems, evaluate their limitations, and work with people.
-      </p>
-      <a href="#contact">
-       Start a conversation →
-      </a>
-     </article>
-    </div>
-   </section>
    <section class="section" id="contact">
     <div class="section-label reveal">
-     06 / SAY HELLO
+     04 / SAY HELLO
     </div>
     <h2 class="section-title reveal">
      Let’s build
@@ -1995,7 +745,7 @@
      </span>
     </h2>
     <p class="contact-intro">
-     Considering me for an AI / ML or fintech role? Explore my case studies, download my CV or project brief, and email me to discuss the fit.
+     Seeking internships and part-time opportunities in Sri Lanka and remotely, with a focus on AI / ML and fintech. Explore my work, download my CV, or get in touch.
     </p>
     <div class="recruiter-links">
      <a class="btn-primary" download="" href="CV%20Official%202026.pdf">
@@ -2138,51 +888,7 @@
     </footer>
    </section>
   </main>
-  <script defer="" src="script.js?v=20261114-byte3">
-  </script>
-  <dialog aria-labelledby="certificate-dialog-title" class="certificate-dialog" id="certificate-dialog">
-   <div class="certificate-dialog-top">
-    <div>
-     <p id="certificate-dialog-issuer">
-     </p>
-     <h2 id="certificate-dialog-title">
-      Certificate preview
-     </h2>
-    </div>
-    <button aria-label="Close certificate preview" class="certificate-close" type="button">
-     ×
-    </button>
-   </div>
-   <div class="certificate-stage">
-    <img alt="" id="certificate-dialog-image"/>
-   </div>
-   <div class="certificate-dialog-bottom">
-    <div>
-     <button aria-label="Previous certificate" id="certificate-previous" type="button">
-      ←
-     </button>
-     <span id="certificate-position">
-     </span>
-     <button aria-label="Next certificate" id="certificate-next" type="button">
-      →
-     </button>
-    </div>
-    <div>
-     <p class="private-original-note">
-      Watermarked preview · Originals shared privately
-     </p>
-     <a hidden="" href="#" id="certificate-verify" rel="noopener noreferrer" target="_blank">
-      Issuer verification ↗
-     </a>
-    </div>
-   </div>
-  </dialog>
-  <script id="certificate-catalog" type="application/json">
-   [{"id": "sliit-aiml-stage-1", "title": "AI/ML Engineer — Stage 1", "issuer": "SLIIT", "category": "AI / ML", "kind": "Course completion", "image": "assets/certificates/sliit-aiml-stage-1.webp", "thumbnail": "assets/certificates/sliit-aiml-stage-1-thumb.webp", "verify": null}, {"id": "sliit-aiml-stage-2", "title": "AI/ML Engineer — Stage 2", "issuer": "SLIIT", "category": "AI / ML", "kind": "Course completion", "image": "assets/certificates/sliit-aiml-stage-2.webp", "thumbnail": "assets/certificates/sliit-aiml-stage-2-thumb.webp", "verify": null}, {"id": "google-generative-ai", "title": "Introduction to Generative AI", "issuer": "Google Cloud / Coursera", "category": "AI / ML", "kind": "Course completion", "image": "assets/certificates/google-generative-ai.webp", "thumbnail": "assets/certificates/google-generative-ai-thumb.webp", "verify": "https://coursera.org/verify/BWWCF2AD8BS8"}, {"id": "google-data-analysis", "title": "AI for Data Analysis", "issuer": "Google / Coursera", "category": "AI / ML", "kind": "Course completion", "image": "assets/certificates/google-data-analysis.webp", "thumbnail": "assets/certificates/google-data-analysis-thumb.webp", "verify": "https://coursera.org/verify/QKGVVQZO3EIF"}, {"id": "google-content-creation", "title": "AI for Content Creation", "issuer": "Google / Coursera", "category": "AI / ML", "kind": "Course completion", "image": "assets/certificates/google-content-creation.webp", "thumbnail": "assets/certificates/google-content-creation-thumb.webp", "verify": "https://coursera.org/verify/N46WZHZWA8CY"}, {"id": "tata-genai-analytics", "title": "GenAI Powered Data Analytics Job Simulation", "issuer": "Tata / Forage", "category": "AI / ML", "kind": "Job simulation", "image": "assets/certificates/tata-genai-analytics.webp", "thumbnail": "assets/certificates/tata-genai-analytics-thumb.webp", "verify": null}, {"id": "aws-generative-ai", "title": "Introduction to Generative AI — Art of the Possible", "issuer": "AWS Training & Certification", "category": "AI / ML", "kind": "Course completion", "image": "assets/certificates/aws-generative-ai.webp", "thumbnail": "assets/certificates/aws-generative-ai-thumb.webp", "verify": null}, {"id": "aws-cloud-essentials", "title": "AWS Foundations: Getting Started with the AWS Cloud Essentials", "issuer": "AWS Training & Certification", "category": "Cloud & web", "kind": "Course completion", "image": "assets/certificates/aws-cloud-essentials.webp", "thumbnail": "assets/certificates/aws-cloud-essentials-thumb.webp", "verify": null}, {"id": "hp-ai-business", "title": "AI for Business Professionals", "issuer": "HP LIFE", "category": "AI / ML", "kind": "Course completion", "image": "assets/certificates/hp-ai-business.webp", "thumbnail": "assets/certificates/hp-ai-business-thumb.webp", "verify": null}, {"id": "hp-critical-thinking", "title": "Critical Thinking in the AI Era", "issuer": "HP LIFE", "category": "AI / ML", "kind": "Course completion", "image": "assets/certificates/hp-critical-thinking.webp", "thumbnail": "assets/certificates/hp-critical-thinking-thumb.webp", "verify": null}, {"id": "alison-ai-safety", "title": "AI Awareness for Safety Professionals", "issuer": "Alison", "category": "AI / ML", "kind": "Course completion", "image": "assets/certificates/alison-ai-safety.webp", "thumbnail": "assets/certificates/alison-ai-safety-thumb.webp", "verify": "https://alison.com/verify/11d4d2c047"}, {"id": "uom-python", "title": "Python for Beginners", "issuer": "University of Moratuwa", "category": "Cloud & web", "kind": "Course completion", "image": "assets/certificates/uom-python.webp", "thumbnail": "assets/certificates/uom-python-thumb.webp", "verify": null}, {"id": "uom-web-design", "title": "Web Design for Beginners", "issuer": "University of Moratuwa", "category": "Cloud & web", "kind": "Course completion", "image": "assets/certificates/uom-web-design.webp", "thumbnail": "assets/certificates/uom-web-design-thumb.webp", "verify": null}, {"id": "leadspring-logistics", "title": "LeadSpring — Logistic Team Leader", "issuer": "IEEE IAS / PES, SLIIT", "category": "Leadership", "kind": "Appreciation", "image": "assets/certificates/leadspring-logistics.webp", "thumbnail": "assets/certificates/leadspring-logistics-thumb.webp", "verify": null}]
-  </script>
-  <script defer="" src="assets/verity-lexicon.js?v=20261114-labs1">
-  </script>
-  <script defer="" src="assets/portfolio-lab.js?v=20261114-labs1">
+  <script defer="" src="script.js?v=20261116-focus1">
   </script>
  </body>
 </html>
