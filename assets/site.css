@@ -430,8 +430,8 @@ ul, ol { padding: 0; list-style: none; }
 .js [data-reveal] { opacity: 0; transform: translateY(28px); filter: blur(6px); }
 .js [data-reveal].in { opacity: 1; transform: none; filter: none; transition: opacity 0.9s var(--ease), transform 1s var(--ease), filter 1s var(--ease); transition-delay: calc(var(--k, 0) * 70ms); }
 /* screenshots wipe in from the bottom */
-.js .shot[data-reveal] { filter: none; transform: none; opacity: 1; clip-path: inset(100% 0 0 0 round 16px); }
-.js .shot[data-reveal].in { clip-path: inset(0 0 0 0 round 16px); transition: clip-path 1.2s cubic-bezier(0.7, 0, 0.2, 1); }
+.js [data-reveal] .shot { clip-path: inset(100% 0 0 0 round 16px); }
+.js [data-reveal].in .shot { clip-path: inset(0 0 0 0 round 16px); transition: clip-path 1.2s cubic-bezier(0.7, 0, 0.2, 1) 0.25s; }
 
 /* Glow + 3D tilt: cards lean toward the cursor with a spotlight */
 .tilt { transform: perspective(900px) rotateX(calc(var(--rx, 0) * 1deg)) rotateY(calc(var(--ry, 0) * 1deg)); transition: transform 0.5s var(--ease), border-color 0.25s; transform-style: preserve-3d; position: relative; }
@@ -458,7 +458,7 @@ ul, ol { padding: 0; list-style: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .hero__aurora span, .portrait__rings, .portrait__panel::after, .status::after { animation: none !important; }
-  .js .split .ch2, .js [data-reveal] { opacity: 1 !important; filter: none !important; transform: none !important; clip-path: none !important; }
+  .js .split .ch2, .js [data-reveal], .js [data-reveal] .shot { opacity: 1 !important; filter: none !important; transform: none !important; clip-path: none !important; }
   .timeline::after { transform: none; }
   .tilt, .magnetic { transform: none !important; }
 }
