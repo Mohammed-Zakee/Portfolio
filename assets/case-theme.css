@@ -1,0 +1,35 @@
+/* Brings the older case-study pages into the Dec 2026 palette and type. Loaded last. */
+@font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage.woff2") format("woff2-variations"), url("fonts/bricolage.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("fonts/geist.woff2") format("woff2-variations"), url("fonts/geist.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root, html[data-theme], html[data-theme="light"], html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-background: #0f1226;
+  --color-primary-text: #eef0fa;
+  --color-grid-line: rgba(220, 222, 255, 0.08);
+  --color-gray-dark: #a0a4c6;
+  --color-text-muted: #a0a4c6;
+  --color-text-muted-strong: #cfd2ea;
+  --color-accent-violet: #c3b4ff;
+  --color-accent-cyan: #c3b4ff;
+  --color-accent-gold: #ffc46b;
+  --glass-bg: #161a36;
+  --glass-border: rgba(220, 222, 255, 0.12);
+  --glass-border-hover: rgba(220, 222, 255, 0.24);
+  --glass-shadow: none;
+  --font-heading: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Geist", system-ui, sans-serif;
+}
+html, body { background: #0f1226 !important; color: #eef0fa; font-family: "Geist", system-ui, sans-serif; }
+body::before, body::after, .reading-progress, .motion-toggle { display: none !important; }
+.case-brand { font-family: "Bricolage Grotesque", sans-serif; letter-spacing: -0.04em; }
+.case-hero h1 { letter-spacing: -0.045em !important; font-variation-settings: "opsz" 96; font-weight: 600 !important; }
+.case-body p, .case-body li { font-size: 15px !important; line-height: 1.75 !important; }
+.case-facts p { font-size: 14px !important; }
+.btn-primary { background: #c3b4ff !important; color: #0f1226 !important; border-radius: 999px !important; border: 0 !important; }
+.btn-ghost { border-radius: 999px !important; border: 1px solid rgba(220, 222, 255, 0.24) !important; color: #eef0fa !important; background: transparent !important; }
+.case-cv { border-radius: 999px !important; }
+.case-contact { background: #c3b4ff !important; color: #0f1226; border-radius: 28px !important; }
+.case-contact .case-eyebrow, .case-contact h2 { color: #0f1226 !important; }
+.case-contact .btn-primary { background: #0f1226 !important; color: #eef0fa !important; }
+.case-contact .btn-ghost { color: #0f1226 !important; border-color: rgba(15, 18, 38, 0.35) !important; }
+:focus-visible { outline: 2px solid #c3b4ff; outline-offset: 3px; }

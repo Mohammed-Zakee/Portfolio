@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html data-theme="light" lang="en">
- <head>
+<html lang="en">
+<head>
+
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <meta content="#0b1224" name="theme-color"/>
+  <meta content="#0f1226" name="theme-color"/>
   <title>
    Zakee Nowfal (Mohammed Zakee) | SLIIT AI &amp; Fintech
   </title>
@@ -106,789 +107,360 @@
   ]
 }
   </script>
-  <link href="style.css?v=20261114-byte3" rel="stylesheet"/>
-  <link href="https://fonts.googleapis.com" rel="preconnect"/>
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-  <!-- Modern Tech Fonts: Space Grotesk for Headings, Plus Jakarta Sans for Body, JetBrains Mono for Code -->
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet"/>
-  <meta content="1200" property="og:image:width"/>
-  <meta content="630" property="og:image:height"/>
-  <meta content="Zakee Nowfal — AI undergraduate at SLIIT, developer and fintech professional" property="og:image:alt"/>
-  <link href="assets/portfolio-lab.css?v=20261114-labs1" rel="stylesheet"/>
-  <link href="assets/portfolio-focus.css?v=20261116-focus1" rel="stylesheet"/>
- </head>
- <body class="homepage-focused">
-  <div aria-hidden="true" class="reading-progress">
-  </div>
-  <button aria-label="Pause decorative animations" aria-pressed="false" class="motion-toggle" type="button">
-   Pause motion
-   <span aria-hidden="true">
-    Ⅱ
-   </span>
-  </button>
-  <a class="skip-link" href="#hero">
-   Skip to content
-  </a>
-  <!-- Theme Initializer script (blocks rendering to avoid flash) -->
-  <script>
-   (function() {
-            try {
-                const theme = localStorage.getItem("portfolio_theme") || "light";
-                document.documentElement.setAttribute("data-theme", theme);
-            } catch (e) {}
-        })();
-  </script>
-  <!-- Floating Glass Pill Navbar -->
-  <header class="navbar-wrapper">
-   <nav aria-label="Main navigation" class="navbar">
-    <a class="nav-logo" href="#hero">
-     <span class="logo-monogram">
-      mz.
-     </span>
-     <span class="logo-name">
-      Mohammed Zakee
-     </span>
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=20261215">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="nav__mark" href="#top" aria-label="Zakee Nowfal, back to top">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M8 10h10L8 22h10M20 22V10l6 12V10" fill="none" stroke="var(--night)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
     </a>
-    <ul class="nav-links">
-     <li>
-      <a class="nav-link" href="#projects">
-       Work
-      </a>
-     </li>
-     <li>
-      <a class="nav-link" href="#about">
-       About
-      </a>
-     </li>
-     <li>
-      <a class="nav-link" href="#experience">
-       Experience
-      </a>
-     </li>
-     <li>
-      <a class="nav-link" href="credentials.html#ledger">
-       Certificates
-      </a>
-     </li>
-     <li>
-      <a class="nav-link" href="#contact">
-       Contact
-      </a>
-     </li>
-    </ul>
-    <div class="nav-controls">
-     <!-- Theme Switch Toggle -->
-     <div class="theme-switch-wrapper" title="Toggle Light/Dark Theme">
-      <label class="theme-switch" for="themeToggle">
-       <input aria-label="Toggle theme" id="themeToggle" type="checkbox"/>
-       <span class="slider">
-        <span class="slider-icon dark-icon">
-         <span aria-hidden="true">
-          ☾
-         </span>
-        </span>
-        <span class="slider-icon light-icon">
-         <span aria-hidden="true">
-          ☀
-         </span>
-        </span>
-       </span>
-      </label>
-     </div>
-     <!-- Resume Download Button -->
-     <a class="nav-cta magnetic-btn" download="" href="CV%20Official%202026.pdf">
-      <span>
-       Resume
-      </span>
-      <span aria-hidden="true">
-       ↓
-      </span>
-     </a>
-    </div>
-   </nav>
+    <nav aria-label="Sections">
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+      </ul>
+    </nav>
+    <p class="nav__clock" aria-label="Local time in Colombo"><span class="dot" aria-hidden="true"></span><span id="clock">Colombo</span></p>
+    <a class="btn btn--small" href="CV%20Official%202026.pdf" download>Résumé <svg aria-hidden="true" focusable="false" class="lucide lucide-arrow-down" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /> </svg></a>
+    <button class="nav__menu" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
   </header>
-  <!-- MAIN PAGE CONTAINER -->
-  <main class="main-container">
-   <!-- 01. HERO / LANDING SECTION -->
-   <section class="hero-section" id="hero">
-    <div class="hero-badge reveal">
-     <span class="badge-dot">
-     </span>
-     <span class="badge-text">
-      ARTIFICIAL INTELLIGENCE · FINTECH · PEOPLE
-     </span>
-    </div>
-    <div class="hero-body">
-     <h1 class="hero-title reveal">
-      Building technology.
-      <br/>
-      <span class="text-gradient">
-       Connecting people.
-      </span>
-     </h1>
-     <p class="hero-subtitle reveal">
-      Zakee Nowfal
-     </p>
-     <p class="professional-line">
-      AI / ML student · Fintech professional · Developer
-     </p>
-     <p class="hero-desc reveal">
-      Third-year
-      <strong>
-       Artificial Intelligence student at SLIIT
-      </strong>
-      and Strategic Partnership Executive. I build practical AI, web, and IoT projects, with a particular interest in applying technology to fintech.
-     </p>
-     <p class="availability-line">
-      <span aria-hidden="true">
-       ●
-      </span>
-      Seeking internships &amp; part-time roles
-      <br/>
-      <span>
-       Sri Lanka &amp; remote · AI / ML &amp; fintech
-      </span>
-     </p>
-     <div class="hero-actions reveal">
-      <a class="btn-primary magnetic-btn" href="#contact">
-       <span>
-        Let's talk opportunities
-       </span>
-       <span aria-hidden="true">
-        →
-       </span>
-      </a>
-      <a class="btn-ghost" href="#projects">
-       <span>
-        View Projects
-       </span>
-      </a>
-     </div>
-    </div>
-    <figure class="hero-portrait">
-     <div aria-hidden="true" class="portrait-orbit">
-      <span>
-       ✦
-      </span>
-     </div>
-     <div aria-hidden="true" class="portrait-sticker">
-      IDEAS INTO
-      <br/>
-      <strong>
-       IMPACT ↗
-      </strong>
-     </div>
-     <img alt="Mohammed Zakee" fetchpriority="high" height="750" src="profile-new.webp" width="600"/>
-     <figcaption>
-      <span>
-       BASED IN SRI LANKA
-      </span>
-      <strong>
-       A technical mind.
-       <br/>
-       A people-first approach.
-      </strong>
-     </figcaption>
-     <span aria-hidden="true" class="portrait-index">
-      01 / INTRODUCTION
-     </span>
-    </figure>
-    <div class="hero-proof">
-     <span>
-      <strong>
-       7+
-      </strong>
-      university projects
-     </span>
-     <span>
-      <strong>
-       14
-      </strong>
-      certificates to explore
-     </span>
-     <span>
-      <strong>
-       Fintech
-      </strong>
-      project leadership
-     </span>
-    </div>
-    <!-- Floating Social Bar -->
-    <div class="hero-socials reveal">
-     <a aria-label="LinkedIn" class="social-icon" href="https://www.linkedin.com/in/mohammed-zakee/" rel="noopener noreferrer" target="_blank">
-      <span aria-hidden="true">
-       in
-      </span>
-     </a>
-     <a aria-label="GitHub" class="social-icon" href="https://github.com/Mohammed-Zakee" rel="noopener noreferrer" target="_blank">
-      <span aria-hidden="true">
-       GH
-      </span>
-     </a>
-     <a aria-label="Instagram" class="social-icon" href="https://www.instagram.com/its.zakee/" rel="noopener noreferrer" target="_blank">
-      <span aria-hidden="true">
-       IG
-      </span>
-     </a>
-     <a aria-label="Linktree" class="social-icon" href="https://linktr.ee/mohammedzakee" rel="noopener noreferrer" target="_blank">
-      <span aria-hidden="true">
-       ↗
-      </span>
-     </a>
-     <a aria-label="Email" class="social-icon" href="mailto:mohammedzakee2006@gmail.com">
-      <span aria-hidden="true">
-       @
-      </span>
-     </a>
-    </div>
-    <div class="scroll-indicator" id="scrollCue">
-     <span class="scroll-text">
-      SCROLL TO DISCOVER
-     </span>
-     <div class="scroll-line">
-     </div>
-    </div>
-    <div class="portfolio-mascot" hidden="" id="portfolio-mascot">
-     <div class="mascot-panel" hidden="" id="mascot-panel">
-      <p class="mascot-eyebrow">
-       MEET BYTE
-      </p>
-      <p>
-       A little curiosity.
-       <br/>
-       A lot to explore.
-      </p>
-      <a href="#projects">
-       Explore Zakee’s projects →
-      </a>
-      <button id="mascot-wave" type="button">
-       Wave again 👋
-      </button>
-      <button id="mascot-hide" type="button">
-       Hide robot
-      </button>
-     </div>
-     <div class="mascot-character">
-      <button aria-controls="mascot-panel" aria-expanded="false" aria-label="Meet Byte, the portfolio robot" class="mascot-toggle" id="mascot-toggle" type="button">
-       <svg aria-hidden="true" focusable="false" height="84" viewbox="0 0 96 112" width="72">
-        <ellipse class="byte-shadow" cx="48" cy="105" rx="27" ry="4">
-        </ellipse>
-        <g class="byte-body">
-         <path class="byte-antenna" d="M48 19V9">
-         </path>
-         <circle class="byte-signal" cx="48" cy="7" r="5">
-         </circle>
-         <g class="byte-arm byte-arm-left">
-          <path d="M25 69L13 82L9 77">
-          </path>
-         </g>
-         <g class="byte-arm byte-arm-right">
-          <path d="M71 69L83 82L87 77">
-          </path>
-         </g>
-         <g class="byte-leg byte-leg-left">
-          <path d="M36 88V100H26">
-          </path>
-         </g>
-         <g class="byte-leg byte-leg-right">
-          <path d="M60 88V100H70">
-          </path>
-         </g>
-         <rect class="byte-shell" height="31" rx="12" width="44" x="26" y="61">
-         </rect>
-         <rect class="byte-shell" height="47" rx="17" width="62" x="17" y="18">
-         </rect>
-         <rect class="byte-face" height="26" rx="9" width="46" x="25" y="28">
-         </rect>
-         <g class="byte-eyes">
-          <circle cx="36" cy="39" r="3.5">
-          </circle>
-          <circle cx="60" cy="39" r="3.5">
-          </circle>
-         </g>
-         <path class="byte-smile" d="M42 46Q48 51 54 46">
-         </path>
-         <path class="byte-code" d="M40 73L35 77L40 81M56 73L61 77L56 81">
-         </path>
-         <circle class="byte-signal" cx="48" cy="78" r="2">
-         </circle>
-        </g>
-       </svg>
-      </button>
-     </div>
-    </div>
-    <button class="mascot-restore" hidden="" id="mascot-restore" type="button">
-     Show robot
-    </button>
-   </section>
-   <div aria-label="Focus areas: Artificial Intelligence, Fintech, Partnerships, Community" class="focus-ribbon">
-    <div aria-hidden="true" class="ribbon-track">
-     <span>
-      ARTIFICIAL INTELLIGENCE
-      <b>
-       ✦
-      </b>
-      FINTECH
-      <b>
-       ✦
-      </b>
-      PARTNERSHIPS
-      <b>
-       ✦
-      </b>
-      COMMUNITY
-      <b>
-       ✦
-      </b>
-     </span>
-     <span>
-      ARTIFICIAL INTELLIGENCE
-      <b>
-       ✦
-      </b>
-      FINTECH
-      <b>
-       ✦
-      </b>
-      PARTNERSHIPS
-      <b>
-       ✦
-      </b>
-      COMMUNITY
-      <b>
-       ✦
-      </b>
-     </span>
-    </div>
-   </div>
-   <section class="section" id="projects">
-    <div class="section-label reveal">
-     01 / SELECTED WORK
-    </div>
-    <div class="section-heading">
-     <h2 class="section-title reveal">
-      Ideas made
-      <span class="text-accent-gold">
-       real.
-      </span>
-     </h2>
-     <p>
-      Web experiences, applied AI, and connected hardware. A selection of what I’ve been building.
-     </p>
-    </div>
-    <article class="work-card featured-project" data-category="AI &amp; data">
-     <div class="featured-image">
-      <span class="featured-kicker">
-       FEATURED SOLO PROJECT / VERITY
-      </span>
-      <a aria-label="Read the Verity case study" href="case-studies/verity.html">
-       <img alt="Actual Verity business intelligence interface" decoding="async" height="720" loading="lazy" src="assets/projects/verity-live.webp" width="1280"/>
-      </a>
-      <span class="featured-caption">
-       Real public interface · Review analytics
-      </span>
-     </div>
-     <div class="featured-copy">
-      <span class="bento-tag">
-       PYTHON · FLASK · NEXT.JS
-      </span>
-      <h3>
-       Making reviews
-       <br/>
-       make sense.
-      </h3>
-      <p>
-       A solo project designed to make collecting Google Maps business information and images easier, with review analysis, charts, and exports in the codebase.
-      </p>
-      <div class="featured-actions">
-       <a class="btn-primary" href="case-studies/verity.html">
-        Read the case study →
-       </a>
-       <a class="btn-ghost" href="case-studies/verity.html#review-lab">
-        Try the interactive demo →
-       </a>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#community">Community</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__grid wrap">
+        <div class="hero__copy">
+          <p class="hero__intro load" style="--d:0">AI undergraduate at SLIIT and project lead in Sri Lankan fintech.</p>
+          <p class="hero__line load" style="--d:1">Building technology.<br>Connecting people.</p>
+          <p class="hero__text load" style="--d:2">I build practical AI and web products, and I spend the rest of my time on the people side of tech: partnerships, events and student communities.</p>
+          <p class="status load" style="--d:3"><span class="status__dot" aria-hidden="true"></span>Open to AI/ML and fintech internships, in Sri Lanka or remote</p>
+          <div class="hero__actions load" style="--d:4">
+            <a class="btn btn--primary" href="#contact">Get in touch</a>
+            <a class="btn" href="#work">See my work</a>
+          </div>
+        </div>
+        <figure class="hero__portrait load" style="--d:1">
+          <div class="portrait__panel" aria-hidden="true">
+            <svg class="portrait__rings" viewBox="0 0 400 400"><circle cx="200" cy="200" r="120"/><circle cx="200" cy="200" r="160"/><circle cx="200" cy="200" r="198"/></svg>
+          </div>
+          <img src="assets/zakee-cutout.webp" alt="Portrait of Zakee Nowfal in a dark suit and blue tie" width="820" height="1213" fetchpriority="high">
+          <figcaption>Colombo, Sri Lanka</figcaption>
+        </figure>
       </div>
-      <p class="project-contribution">
-       <strong>
-        Evidence available
-       </strong>
-       <br/>
-       Try the rule-based demo, inspect the source, and read the behavior checks and limitations.
-      </p>
-     </div>
-    </article>
-    <div class="work-grid">
-     <article class="work-card reveal" data-category="Web development">
-      <a aria-label="Enlarge boarding project screenshot" class="work-visual work-screenshot visual-housing" href="assets/projects/boarding-live.webp" rel="noopener noreferrer" target="_blank">
-       <img alt="Boarding Solution student housing project — actual public landing interface" decoding="async" height="720" loading="lazy" src="assets/projects/boarding-live.webp" width="1280"/>
-       <span>
-        ACTUAL LIVE INTERFACE ↗
-       </span>
-      </a>
-      <div class="work-content">
-       <div class="work-meta">
-        <span>
-         Web development
-        </span>
-        <span>
-         03
-        </span>
-       </div>
-       <h3>
-        Boarding Solution
-       </h3>
-       <p class="work-summary">
-        A student housing platform. Listing, map, and dashboard code is linked; the public landing interface is available to explore.
-       </p>
-       <p class="project-contribution">
-        <strong>
-         Solo project
-        </strong>
-        <br/>
-        I built the student housing platform with listing search, maps, saved properties, and dashboards.
-       </p>
-       <p class="work-stack">
-        Next.js · Firebase · Leaflet
-       </p>
-       <div class="work-links">
-        <a aria-label="Open Boarding Solution live website" class="project-live" href="https://boarding-solution.vercel.app" rel="noopener noreferrer" target="_blank">
-         Live website ↗
-        </a>
-        <a aria-label="View Boarding Solution source on GitHub" href="https://github.com/Mohammed-Zakee/boarding-solution" rel="noopener noreferrer" target="_blank">
-         GitHub ↗
-        </a>
-       </div>
+      <h1 class="hero__name" id="heroName" aria-label="Zakee Nowfal">
+        <span class="hero__word" aria-hidden="true">Zakee</span>
+        <span class="hero__word" aria-hidden="true">Nowfal</span>
+      </h1>
+      <dl class="hero__facts wrap">
+        <div><dt>7+</dt><dd>university projects shipped</dd></div>
+        <div><dt>14</dt><dd>certificates, mostly AI and ML</dd></div>
+        <div><dt>3</dt><dd>current roles across fintech</dd></div>
+        <div><dt>4</dt><dd>languages: English, Sinhala, Tamil, Arabic</dd></div>
+      </dl>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>Python</span><span>Machine learning</span><span>JavaScript</span><span>React</span><span>Next.js</span><span>Flask</span><span>Node.js</span><span>MongoDB</span><span>Firebase</span><span>AWS</span><span>ESP32</span><span>Fintech</span><span>Partnerships</span>
+          <span>Python</span><span>Machine learning</span><span>JavaScript</span><span>React</span><span>Next.js</span><span>Flask</span><span>Node.js</span><span>MongoDB</span><span>Firebase</span><span>AWS</span><span>ESP32</span><span>Fintech</span><span>Partnerships</span>
+        </div>
       </div>
-     </article>
-     <article class="work-card" data-category="AI &amp; data">
-      <div class="work-content">
-       <div class="work-meta">
-        <span>
-         NEW / SYNTHETIC DATA EXPERIMENT
-        </span>
-        <span>
-         AI × FINTECH
-        </span>
-       </div>
-       <h3>
-        Transaction Signals
-       </h3>
-       <p class="work-summary">
-        Demonstrated: an adjustable baseline on 200 synthetic evaluation records, with precision, recall, and CSV export.
-       </p>
-       <p class="project-contribution">
-        <strong>
-         Portfolio experiment · Added November 2026
-        </strong>
-        <br/>
-        Statistical baseline using entirely synthetic data.
-       </p>
-       <p class="work-stack">
-        JavaScript · Statistical baselines · Evaluation
-       </p>
-       <div class="work-links">
-        <a href="case-studies/transaction-signals.html">
-         Try the experiment &amp; read the case study →
-        </a>
-       </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section wrap" id="work" aria-labelledby="work-title">
+      <header class="section__head">
+        <h2 id="work-title">Selected work</h2>
+        <p>Things I’ve built, solo and with teams. The first two you can try right here.</p>
+      </header>
+
+      <article class="feature">
+        <div class="feature__media">
+          <a href="case-studies/verity.html" class="shot" aria-label="Read the Verity case study">
+            <img src="assets/projects/verity-live.webp" alt="Verity’s live review analytics interface" width="1280" height="720" loading="lazy" decoding="async">
+          </a>
+        </div>
+        <div class="feature__body">
+          <p class="kicker">Solo project, AI and data</p>
+          <h3>Verity</h3>
+          <p>Collects Google Maps business details and images, then makes hundreds of reviews readable with sentiment analysis, charts and exports.</p>
+          <p class="stack">Python, Flask, Next.js</p>
+          <div class="links">
+            <a class="btn btn--primary" href="case-studies/verity.html">Read the case study</a>
+            <button class="btn" type="button" data-video="assets/verity-walkthrough.mp4" data-captions="assets/verity-walkthrough.vtt" data-title="Verity in 35 seconds"><svg aria-hidden="true" focusable="false" class="lucide lucide-play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <polygon points="6 3 20 12 6 21 6 3" /> </svg> Watch 35 s overview</button>
+          </div>
+        </div>
+        <div class="lab" id="sentimentLab">
+          <div class="lab__head">
+            <label for="labInput">Try Verity’s sentiment baseline</label>
+            <span class="lab__badge" id="labLabel">Mixed</span>
+          </div>
+          <input id="labInput" type="text" maxlength="240" value="Friendly staff and delicious food, but the wait was too long." autocomplete="off" spellcheck="false">
+          <p class="lab__out" id="labOut" aria-live="polite"></p>
+          <div class="lab__meter" aria-hidden="true"><span id="labMeter"></span></div>
+          <p class="lab__note">Runs Verity’s own word lists and negation rule in your browser. Nothing is sent anywhere.</p>
+        </div>
+      </article>
+
+      <div class="cards">
+        <article class="card card--signals">
+          <p class="kicker">Experiment, AI × fintech</p>
+          <h3>Transaction Signals</h3>
+          <p>How many alerts are too many? A transparent anomaly baseline on 200 synthetic transactions. Drag the threshold and watch precision trade against recall.</p>
+          <div class="signals" id="signals">
+            <canvas id="signalsPlot" width="640" height="180" aria-label="Dot plot of 200 synthetic transactions by anomaly score" role="img"></canvas>
+            <label class="signals__control" for="threshold">Alert threshold <output id="thresholdOut">2.0 σ</output></label>
+            <input id="threshold" type="range" min="0.5" max="4.5" step="0.1" value="2">
+            <dl class="signals__stats">
+              <div><dt id="precisionOut">100%</dt><dd>precision</dd></div>
+              <div><dt id="recallOut">77%</dt><dd>recall</dd></div>
+              <div><dt id="flaggedOut">17</dt><dd>alerts raised</dd></div>
+            </dl>
+          </div>
+          <p class="stack">JavaScript, statistical baselines, evaluation</p>
+          <a class="textlink" href="case-studies/transaction-signals.html">Read the write-up</a>
+        </article>
+
+        <article class="card">
+          <a class="shot" href="https://boarding-solution.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Boarding Solution live site">
+            <img src="assets/projects/boarding-live.webp" alt="Boarding Solution landing page" width="1265" height="712" loading="lazy" decoding="async">
+          </a>
+          <p class="kicker">Solo project, web</p>
+          <h3>Boarding Solution</h3>
+          <p>Helps students find housing in Sri Lanka, with listing search, maps, saved places and dashboards.</p>
+          <p class="stack">Next.js, Firebase, Leaflet</p>
+          <div class="links">
+            <a class="textlink" href="https://boarding-solution.vercel.app" target="_blank" rel="noopener noreferrer">Live site <svg aria-hidden="true" focusable="false" class="lucide lucide-arrow-up-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></a>
+            <a class="textlink" href="https://github.com/Mohammed-Zakee/boarding-solution" target="_blank" rel="noopener noreferrer">Source <svg aria-hidden="true" focusable="false" class="lucide lucide-github" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /> <path d="M9 18c-4.51 2-5-2-7-2" /> </svg></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="shot" href="https://q-domains-fko5.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open QDomains live site">
+            <img src="assets/projects/qdomains-live.webp" alt="QDomains marketplace interface" width="1274" height="717" loading="lazy" decoding="async">
+          </a>
+          <p class="kicker">Solo project, web</p>
+          <h3>QDomains</h3>
+          <p>A domain marketplace prototype with search, pricing and account flows. Availability is simulated.</p>
+          <p class="stack">React, JavaScript</p>
+          <div class="links">
+            <a class="textlink" href="https://q-domains-fko5.vercel.app/" target="_blank" rel="noopener noreferrer">Live site <svg aria-hidden="true" focusable="false" class="lucide lucide-arrow-up-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></a>
+            <a class="textlink" href="https://github.com/Mohammed-Zakee/QDomains" target="_blank" rel="noopener noreferrer">Source <svg aria-hidden="true" focusable="false" class="lucide lucide-github" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /> <path d="M9 18c-4.51 2-5-2-7-2" /> </svg></a>
+          </div>
+        </article>
       </div>
-     </article>
-    </div>
-    <div class="focus-links">
-     <a href="projects.html">
-      All projects &amp; source links →
-     </a>
-     <a href="case-studies/verity.html#engineering-evidence">
-      Inspect code &amp; behavior checks →
-     </a>
-    </div>
-   </section>
-   <!-- 02. ABOUT & BENTO GRID SECTION -->
-   <section class="section" id="about">
-    <div class="section-label">
-     02 / ABOUT
-    </div>
-    <h2 class="section-title">
-     Technology, with a people-first approach.
-    </h2>
-    <p class="focus-bio">
-     I’m Mohammed Zakee, also known as Zakee Nowfal—an Artificial Intelligence undergraduate at SLIIT, a developer, and a fintech professional. I build practical software and enjoy connecting technical work with people and business needs.
-    </p>
-    <div class="focus-chips">
-     <span>
-      SLIIT · BSc (Hons) IT, specializing in AI
-     </span>
-     <span>
-      Python · JavaScript · React · SQL
-     </span>
-     <span>
-      Based in Sri Lanka
-     </span>
-    </div>
-    <div class="focus-links">
-     <a href="background.html#introduction">
-      Watch my 40-second introduction →
-     </a>
-     <a href="background.html#community">
-      Community &amp; leadership →
-     </a>
-     <a href="credentials.html#ledger">
-      Explore 14 certificates →
-     </a>
-    </div>
-   </section>
-   <!-- 03. EXPERIENCE & TIMELINE SECTION -->
-   <section class="section" id="experience">
-    <div class="section-label reveal">
-     03 / EXPERIENCE
-    </div>
-    <h2 class="section-title reveal">
-     Professional
-     <span class="text-accent-gold">
-      Journey
-     </span>
-    </h2>
-    <div class="timeline">
-     <article class="timeline-item reveal">
-      <div class="timeline-marker">
-       <div class="timeline-dot">
-       </div>
+
+      <div class="index">
+        <h3 class="index__title">More projects</h3>
+        <ul class="index__list">
+          <li><span class="index__name">Smart Greenhouse</span><span class="index__desc">Led the team building an ESP32 system where sensor readings drive the growing conditions.</span><span class="index__tag">IoT, team lead</span><a class="index__link" href="case-studies/smart-greenhouse.html">Case study</a></li>
+          <li><span class="index__name">Voice-to-Task</span><span class="index__desc">Turns a spoken thought into a reminder: speech-to-text, task and time extraction, calendar sync.</span><span class="index__tag">AI, solo</span><a class="index__link" href="CV%20Official%202026.pdf">In my CV</a></li>
+          <li><span class="index__name">DentAI</span><span class="index__desc">One platform connecting patients, doctors, administrators and pharmacies.</span><span class="index__tag">Healthcare, solo</span><a class="index__link" href="CV%20Official%202026.pdf">In my CV</a></li>
+          <li><span class="index__name">MindMate</span><span class="index__desc">Student wellness and academic planning in one place.</span><span class="index__tag">Web</span><a class="index__link" href="https://github.com/Mohammed-Zakee/MindMate" target="_blank" rel="noopener noreferrer">Source</a></li>
+          <li><span class="index__name">OrantaHolidays</span><span class="index__desc">A travel website I built and deployed on cPanel, learning hosting from scratch.</span><span class="index__tag">Web, client</span><span class="index__link"></span></li>
+          <li><span class="index__name">Project Phoenix</span><span class="index__desc">University car rental web application.</span><span class="index__tag">Web, university</span><a class="index__link" href="https://github.com/Mohammed-Zakee/Project-Phoenix" target="_blank" rel="noopener noreferrer">Source</a></li>
+          <li><span class="index__name">Golden Palm Hotel</span><span class="index__desc">University hotel reservation system.</span><span class="index__tag">Web, university</span><a class="index__link" href="https://github.com/Mohammed-Zakee/Golden-Palm-Hotel-Reservation-System" target="_blank" rel="noopener noreferrer">Source</a></li>
+        </ul>
+        <p class="award"><svg aria-hidden="true" focusable="false" class="lucide lucide-trophy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /> <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /> <path d="M4 22h16" /> <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" /> <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" /> <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /> </svg> With team NetRunners, I won at Intellicon ’25 and the Microsoft Mini Hackathon.</p>
       </div>
-      <div class="timeline-card glass-card">
-       <div class="timeline-header">
-        <span class="timeline-dates">
-         FEB 2026 — PRESENT
-        </span>
-        <span class="timeline-status-badge">
-         CURRENT
-        </span>
-       </div>
-       <h3 class="timeline-role">
-        Project Lead
-       </h3>
-       <h4 class="timeline-org">
-        Fintech Association of Sri Lanka (FASL)
-       </h4>
-       <p class="timeline-desc">
-        Project leadership within Sri Lanka’s fintech community, alongside my university studies.
-       </p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section wrap about" id="about" aria-labelledby="about-title">
+      <header class="section__head">
+        <h2 id="about-title">About</h2>
+      </header>
+      <div class="about__grid">
+        <div class="about__story">
+          <p class="lead">I’m Mohammed Zakee, also known as Zakee Nowfal. I study artificial intelligence at SLIIT, and I like the problems where code meets people.</p>
+          <p>Most weeks I split my time between building things and bringing people together: shipping AI and web projects, building fintech partnerships at Fintech Digital, and leading projects for the Fintech Association of Sri Lanka. I grew up between Jeddah and Colombo, which is part of why I enjoy working across teams and languages.</p>
+          <button class="btn" type="button" data-video="assets/zakee-introduction.mp4" data-captions="assets/zakee-introduction.vtt" data-title="Meet Zakee in 40 seconds"><svg aria-hidden="true" focusable="false" class="lucide lucide-play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <polygon points="6 3 20 12 6 21 6 3" /> </svg> Watch my 40-second intro</button>
+        </div>
+        <dl class="facts">
+          <div><dt>Studying</dt><dd>BSc (Hons) in Information Technology, specializing in Artificial Intelligence, SLIIT Malabe. Year 3.</dd></div>
+          <div><dt>Before that</dt><dd>Sri Lankan International School, Jeddah, Saudi Arabia.</dd></div>
+          <div><dt>Languages I code in</dt><dd>Python, JavaScript, Java, SQL, C++</dd></div>
+          <div><dt>Tools I reach for</dt><dd>React, Next.js, Node and Express, Flask, MongoDB, MySQL, Firebase, AWS, ESP32</dd></div>
+          <div><dt>Languages I speak</dt><dd>English, Sinhala, Tamil, Arabic</dd></div>
+        </dl>
       </div>
-     </article>
-     <article class="timeline-item reveal">
-      <div class="timeline-marker">
-       <div class="timeline-dot">
-       </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section wrap" id="experience" aria-labelledby="exp-title">
+      <header class="section__head">
+        <h2 id="exp-title">Experience</h2>
+        <p>Three current roles alongside university, all in fintech.</p>
+      </header>
+      <ol class="timeline">
+        <li class="is-current">
+          <p class="timeline__when">Feb 2026 – now</p>
+          <div><h3>Project Lead</h3><p class="timeline__org">Fintech Association of Sri Lanka (FASL)</p><p>Leading projects inside Sri Lanka’s fintech community.</p></div>
+        </li>
+        <li class="is-current">
+          <p class="timeline__when">Nov 2025 – now</p>
+          <div><h3>Project Lead, QChat Pay</h3><p class="timeline__org">Fintech Digital Pvt Ltd</p><p>Leading the QChat Pay project, where product development meets payments.</p></div>
+        </li>
+        <li class="is-current">
+          <p class="timeline__when">Aug 2025 – now</p>
+          <div><h3>Strategic Partnership Executive</h3><p class="timeline__org">Fintech Digital Pvt Ltd</p><p>Building partnerships where technology and business relationships meet.</p></div>
+        </li>
+        <li>
+          <p class="timeline__when">Aug – Nov 2025</p>
+          <div><h3>Project Lead, Singapore Fintech Festival</h3><p class="timeline__org">Fintech Digital Pvt Ltd</p><p>Coordinated the team for the company’s Singapore Fintech Festival presence.</p></div>
+        </li>
+        <li>
+          <p class="timeline__when">May – Nov 2025</p>
+          <div><h3>Seasonal Exam Invigilator</h3><p class="timeline__org">British Council</p><p>Ran structured exam sessions where accuracy and conduct mattered.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="section wrap" id="community" aria-labelledby="com-title">
+      <header class="section__head">
+        <h2 id="com-title">Community</h2>
+        <p>Where I organize, volunteer and handle the money.</p>
+      </header>
+      <div class="orgs">
+        <article class="org org--wide">
+          <h3>IEEE Student Branch of SLIIT</h3>
+          <p class="org__role">Assistant Treasurer, 2026/27</p>
+          <ul class="chips"><li>TransitionX 2026, finance lead</li><li>LeadSpring 2025, logistics lead</li><li>CellSpell 2025, program co-lead</li><li>RoboMesh 2025, finance team</li></ul>
+        </article>
+        <article class="org">
+          <h3>Faculty of Computing Student Community</h3>
+          <p class="org__role">Committee member</p>
+          <ul class="chips"><li>Wiramaya 2026</li><li>Blood Donation 2026</li><li>Wasantha Muduwora 2026</li><li>SLIIT Bash 2026</li></ul>
+        </article>
+        <article class="org">
+          <h3>Student Interactive Society</h3>
+          <p class="org__role">Volunteer and event crew</p>
+          <ul class="chips"><li>Euphoria 2025</li><li>ODYSSEY 2024</li></ul>
+        </article>
+        <article class="org">
+          <h3>SDG Sprints 2026</h3>
+          <p class="org__role">University ambassador</p>
+        </article>
+        <article class="org">
+          <h3>United Nations</h3>
+          <p class="org__role">Online volunteer</p>
+        </article>
       </div>
-      <div class="timeline-card glass-card">
-       <div class="timeline-header">
-        <span class="timeline-dates">
-         AUG 2025 — PRESENT
-        </span>
-        <span class="timeline-status-badge">
-         CURRENT
-        </span>
-       </div>
-       <h3 class="timeline-role">
-        Strategic Partnership Executive
-       </h3>
-       <h4 class="timeline-org">
-        Fintech Digital Pvt Ltd
-       </h4>
-       <p class="timeline-desc">
-        Working at the intersection of technology, business relationships, and fintech partnerships.
-       </p>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section wrap" id="certificates" aria-labelledby="cert-title">
+      <header class="section__head">
+        <h2 id="cert-title">Certificates</h2>
+        <p>Fourteen courses and simulations. Click any one to see it full size.</p>
+      </header>
+      <div class="filters" role="group" aria-label="Filter certificates">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="AI / ML" aria-pressed="false">AI and ML</button>
+        <button type="button" class="filter" data-filter="Cloud & web" aria-pressed="false">Cloud and web</button>
+        <button type="button" class="filter" data-filter="Leadership" aria-pressed="false">Leadership</button>
       </div>
-     </article>
-     <article class="timeline-item reveal">
-      <div class="timeline-marker">
-       <div class="timeline-dot">
-       </div>
+      <ul class="certs" id="certs">
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="AI/ML Engineer — Stage 1" data-issuer="SLIIT" data-kind="Course completion" data-full="assets/certificates/sliit-aiml-stage-1.webp" data-verify=""><img src="assets/certificates/sliit-aiml-stage-1-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>AI/ML Engineer — Stage 1</strong><span>SLIIT</span></span></button></li>
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="AI/ML Engineer — Stage 2" data-issuer="SLIIT" data-kind="Course completion" data-full="assets/certificates/sliit-aiml-stage-2.webp" data-verify=""><img src="assets/certificates/sliit-aiml-stage-2-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>AI/ML Engineer — Stage 2</strong><span>SLIIT</span></span></button></li>
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="Introduction to Generative AI" data-issuer="Google Cloud / Coursera" data-kind="Course completion" data-full="assets/certificates/google-generative-ai.webp" data-verify="https://coursera.org/verify/BWWCF2AD8BS8"><img src="assets/certificates/google-generative-ai-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>Introduction to Generative AI</strong><span>Google Cloud / Coursera</span></span></button></li>
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="AI for Data Analysis" data-issuer="Google / Coursera" data-kind="Course completion" data-full="assets/certificates/google-data-analysis.webp" data-verify="https://coursera.org/verify/QKGVVQZO3EIF"><img src="assets/certificates/google-data-analysis-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>AI for Data Analysis</strong><span>Google / Coursera</span></span></button></li>
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="AI for Content Creation" data-issuer="Google / Coursera" data-kind="Course completion" data-full="assets/certificates/google-content-creation.webp" data-verify="https://coursera.org/verify/N46WZHZWA8CY"><img src="assets/certificates/google-content-creation-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>AI for Content Creation</strong><span>Google / Coursera</span></span></button></li>
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="GenAI Powered Data Analytics Job Simulation" data-issuer="Tata / Forage" data-kind="Job simulation" data-full="assets/certificates/tata-genai-analytics.webp" data-verify=""><img src="assets/certificates/tata-genai-analytics-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>GenAI Powered Data Analytics Job Simulation</strong><span>Tata / Forage</span></span></button></li>
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="Introduction to Generative AI — Art of the Possible" data-issuer="AWS Training &amp; Certification" data-kind="Course completion" data-full="assets/certificates/aws-generative-ai.webp" data-verify=""><img src="assets/certificates/aws-generative-ai-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>Introduction to Generative AI — Art of the Possible</strong><span>AWS Training &amp; Certification</span></span></button></li>
+        <li data-cat="Cloud &amp; web"><button type="button" class="cert" data-title="AWS Foundations: Getting Started with the AWS Cloud Essentials" data-issuer="AWS Training &amp; Certification" data-kind="Course completion" data-full="assets/certificates/aws-cloud-essentials.webp" data-verify=""><img src="assets/certificates/aws-cloud-essentials-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>AWS Foundations: Getting Started with the AWS Cloud Essentials</strong><span>AWS Training &amp; Certification</span></span></button></li>
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="AI for Business Professionals" data-issuer="HP LIFE" data-kind="Course completion" data-full="assets/certificates/hp-ai-business.webp" data-verify=""><img src="assets/certificates/hp-ai-business-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>AI for Business Professionals</strong><span>HP LIFE</span></span></button></li>
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="Critical Thinking in the AI Era" data-issuer="HP LIFE" data-kind="Course completion" data-full="assets/certificates/hp-critical-thinking.webp" data-verify=""><img src="assets/certificates/hp-critical-thinking-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>Critical Thinking in the AI Era</strong><span>HP LIFE</span></span></button></li>
+        <li data-cat="AI / ML"><button type="button" class="cert" data-title="AI Awareness for Safety Professionals" data-issuer="Alison" data-kind="Course completion" data-full="assets/certificates/alison-ai-safety.webp" data-verify="https://alison.com/verify/11d4d2c047"><img src="assets/certificates/alison-ai-safety-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>AI Awareness for Safety Professionals</strong><span>Alison</span></span></button></li>
+        <li data-cat="Cloud &amp; web"><button type="button" class="cert" data-title="Python for Beginners" data-issuer="University of Moratuwa" data-kind="Course completion" data-full="assets/certificates/uom-python.webp" data-verify=""><img src="assets/certificates/uom-python-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>Python for Beginners</strong><span>University of Moratuwa</span></span></button></li>
+        <li data-cat="Cloud &amp; web"><button type="button" class="cert" data-title="Web Design for Beginners" data-issuer="University of Moratuwa" data-kind="Course completion" data-full="assets/certificates/uom-web-design.webp" data-verify=""><img src="assets/certificates/uom-web-design-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>Web Design for Beginners</strong><span>University of Moratuwa</span></span></button></li>
+        <li data-cat="Leadership"><button type="button" class="cert" data-title="LeadSpring — Logistic Team Leader" data-issuer="IEEE IAS / PES, SLIIT" data-kind="Appreciation" data-full="assets/certificates/leadspring-logistics.webp" data-verify=""><img src="assets/certificates/leadspring-logistics-thumb.webp" alt="" loading="lazy" decoding="async" width="401" height="310"><span><strong>LeadSpring — Logistic Team Leader</strong><span>IEEE IAS / PES, SLIIT</span></span></button></li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <div class="contact__lead">
+          <h2 id="contact-title">Let’s build what’s next.</h2>
+          <p>Hiring for an AI/ML or fintech internship, or have a project in mind? Send a note and I’ll reply within a couple of days.</p>
+          <div class="email">
+            <a href="mailto:mohammedzakee2006@gmail.com" class="email__link">mohammedzakee2006@gmail.com</a>
+            <button type="button" class="email__copy" id="copyEmail" aria-label="Copy email address"><svg aria-hidden="true" focusable="false" class="lucide lucide-copy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /> </svg><span>Copy</span></button>
+          </div>
+          <ul class="socials">
+            <li><a href="https://www.linkedin.com/in/mohammed-zakee/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="lucide lucide-linkedin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /> <rect width="4" height="12" x="2" y="9" /> <circle cx="4" cy="4" r="2" /> </svg> LinkedIn</a></li>
+            <li><a href="https://github.com/Mohammed-Zakee" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="lucide lucide-github" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /> <path d="M9 18c-4.51 2-5-2-7-2" /> </svg> GitHub</a></li>
+            <li><a href="https://www.instagram.com/its.zakee/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="lucide lucide-instagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /> </svg> Instagram</a></li>
+            <li><a href="https://linktr.ee/mohammedzakee" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="lucide lucide-link" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" /> <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" /> </svg> Linktree</a></li>
+          </ul>
+          <div class="links">
+            <a class="btn" href="CV%20Official%202026.pdf" download><svg aria-hidden="true" focusable="false" class="lucide lucide-file-text" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /> </svg> Download CV</a>
+            <a class="btn" href="assets/Mohammed-Zakee-Project-Brief.pdf" download><svg aria-hidden="true" focusable="false" class="lucide lucide-file-down" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="M12 18v-6" /> <path d="m9 15 3 3 3-3" /> </svg> Project brief</a>
+          </div>
+        </div>
+        <form class="form" id="contactForm" action="https://formspree.io/f/xvonzpge" method="POST">
+          <div class="form__row">
+            <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="120" required></div>
+            <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+          </div>
+          <div class="form__row">
+            <div class="field"><label for="f-company">Company <span>(optional)</span></label><input id="f-company" name="company" autocomplete="organization" maxlength="160"></div>
+            <div class="field"><label for="f-purpose">About</label>
+              <select id="f-purpose" name="purpose">
+                <option>AI / ML opportunity</option>
+                <option>Software engineering opportunity</option>
+                <option>Fintech / product opportunity</option>
+                <option>Project collaboration</option>
+                <option>Something else</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" minlength="10" maxlength="5000" required placeholder="A line or two about the role or project."></textarea></div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <button class="btn btn--primary btn--block" type="submit" id="sendBtn">Send message <svg aria-hidden="true" focusable="false" class="lucide lucide-send" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /> <path d="m21.854 2.147-10.94 10.939" /> </svg></button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </form>
       </div>
-      <div class="timeline-card glass-card">
-       <div class="timeline-header">
-        <span class="timeline-dates">
-         NOV 2025 — PRESENT
-        </span>
-        <span class="timeline-status-badge">
-         CURRENT
-        </span>
-       </div>
-       <h3 class="timeline-role">
-        Project Lead — QChat Pay
-       </h3>
-       <h4 class="timeline-org">
-        Fintech Digital Pvt Ltd
-       </h4>
-       <p class="timeline-desc">
-        Project leadership experience on QChat Pay, bringing together my interests in fintech and product development.
-       </p>
-      </div>
-     </article>
-    </div>
-    <div class="focus-links">
-     <a href="background.html#earlier-experience">
-      Earlier experience →
-     </a>
-    </div>
-   </section>
-   <!-- 05. CERTIFICATIONS LEDGER SECTION -->
-   <!-- 06. COMMUNITY & SOCIAL ENGAGEMENTS -->
-   <!-- 07. CONTACT SECTION -->
-   <section class="section" id="contact">
-    <div class="section-label reveal">
-     04 / SAY HELLO
-    </div>
-    <h2 class="section-title reveal">
-     Let’s build
-     <span class="text-accent-gold">
-      what’s next.
-     </span>
-    </h2>
-    <p class="contact-intro">
-     Seeking internships and part-time opportunities in Sri Lanka and remotely, with a focus on AI / ML and fintech. Explore my work, download my CV, or get in touch.
-    </p>
-    <div class="recruiter-links">
-     <a class="btn-primary" download="" href="CV%20Official%202026.pdf">
-      Download my CV ↓
-     </a>
-     <a class="btn-ghost" href="https://www.linkedin.com/in/mohammed-zakee/" rel="noopener noreferrer" target="_blank">
-      Connect on LinkedIn ↗
-     </a>
-     <a class="btn-ghost" download="" href="assets/Mohammed-Zakee-Project-Brief.pdf">
-      Project brief ↓
-     </a>
-    </div>
-    <div class="contact-card contact-layout">
-     <aside class="contact-direct">
-      <span class="bento-tag">
-       START A CONVERSATION
-      </span>
-      <h3>
-       Let’s talk about
-       <br/>
-       the right fit.
-      </h3>
-      <p>
-       Share the role, project, or question you have in mind.
-      </p>
-      <a class="btn-primary" href="mailto:mohammedzakee2006@gmail.com">
-       Email me directly ↗
-      </a>
-      <a class="direct-address" href="mailto:mohammedzakee2006@gmail.com">
-       mohammedzakee2006@gmail.com
-      </a>
-      <a download="" href="assets/Mohammed-Zakee-Project-Brief.pdf">
-       Download project brief ↓
-      </a>
-     </aside>
-     <form action="https://formspree.io/f/xvonzpge" class="contact-form" id="contactForm" method="POST">
-      <div class="form-grid">
-       <div>
-        <label for="contact-name">
-         Name
-         <span>
-          (required)
-         </span>
-        </label>
-        <input autocomplete="name" id="contact-name" maxlength="120" name="name" required=""/>
-       </div>
-       <div>
-        <label for="contact-email">
-         Email
-         <span>
-          (required)
-         </span>
-        </label>
-        <input autocomplete="email" id="contact-email" maxlength="254" name="email" required="" type="email"/>
-       </div>
-       <div>
-        <label for="contact-company">
-         Company
-         <span>
-          (optional)
-         </span>
-        </label>
-        <input autocomplete="organization" id="contact-company" maxlength="160" name="company"/>
-       </div>
-       <div>
-        <label for="contact-purpose">
-         I’m reaching out about
-        </label>
-        <select id="contact-purpose" name="purpose">
-         <option>
-          AI / ML opportunity
-         </option>
-         <option>
-          Software engineering opportunity
-         </option>
-         <option>
-          Fintech / product opportunity
-         </option>
-         <option>
-          Project collaboration
-         </option>
-         <option>
-          Something else
-         </option>
-        </select>
-       </div>
-       <div class="form-wide">
-        <label for="contact-message">
-         Message
-         <span>
-          (required)
-         </span>
-        </label>
-        <textarea id="contact-message" maxlength="5000" minlength="10" name="message" placeholder="Tell me a little about the opportunity or your question." required="" rows="5"></textarea>
-       </div>
-      </div>
-      <p class="form-note">
-       Your message is submitted through Formspree. You can also email me directly.
-      </p>
-      <button class="btn-primary" type="submit">
-       Send message ↗
-      </button>
-     </form>
-    </div>
-    <!-- Footer -->
-    <footer class="footer">
-     <p class="footer-direct">
-      Or email directly at
-      <a class="email-link" href="mailto:mohammedzakee2006@gmail.com">
-       mohammedzakee2006@gmail.com
-      </a>
-     </p>
-     <div class="footer-bottom">
-      <p class="copy-text">
-       © 2026 Mohammed Zakee. Made with curiosity and purpose.
-      </p>
-      <div class="footer-social-links">
-       <a aria-label="LinkedIn" href="https://www.linkedin.com/in/mohammed-zakee/" rel="noopener noreferrer" target="_blank">
-        <span aria-hidden="true">
-         in
-        </span>
-       </a>
-       <a aria-label="GitHub" href="https://github.com/Mohammed-Zakee" rel="noopener noreferrer" target="_blank">
-        <span aria-hidden="true">
-         GH
-        </span>
-       </a>
-       <a aria-label="Instagram" href="https://www.instagram.com/its.zakee/" rel="noopener noreferrer" target="_blank">
-        <span aria-hidden="true">
-         IG
-        </span>
-       </a>
-       <a aria-label="Linktree" href="https://linktr.ee/mohammedzakee" rel="noopener noreferrer" target="_blank">
-        <span aria-hidden="true">
-         ↗
-        </span>
-       </a>
-      </div>
-     </div>
-    </footer>
-   </section>
+    </section>
   </main>
-  <script defer="" src="script.js?v=20261116-focus1">
-  </script>
- </body>
+
+  <div class="footer-band"><footer class="footer wrap">
+    <p>© 2026 Zakee Nowfal</p>
+    <p>Hand-built, hosted on GitHub Pages.</p>
+    <a href="#top" class="textlink">Back to top <svg aria-hidden="true" focusable="false" class="lucide lucide-arrow-up" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /> </svg></a>
+  </footer></div>
+
+  <dialog class="modal" id="videoModal" aria-label="Video">
+    <div class="modal__bar"><p id="videoTitle"></p><button type="button" class="modal__close" data-close aria-label="Close video"><svg aria-hidden="true" focusable="false" class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button></div>
+    <video id="videoEl" controls playsinline preload="none"></video>
+  </dialog>
+
+  <dialog class="modal modal--cert" id="certModal" aria-label="Certificate">
+    <div class="modal__bar"><p id="certTitle"></p><button type="button" class="modal__close" data-close aria-label="Close certificate"><svg aria-hidden="true" focusable="false" class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button></div>
+    <img id="certImg" alt="">
+    <div class="modal__foot">
+      <p id="certMeta"></p>
+      <div class="modal__nav">
+        <a id="certVerify" class="textlink" target="_blank" rel="noopener noreferrer" hidden>Verify <svg aria-hidden="true" focusable="false" class="lucide lucide-arrow-up-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></a>
+        <button type="button" class="btn btn--small" id="certPrev" aria-label="Previous certificate"><svg aria-hidden="true" focusable="false" class="lucide lucide-chevron-left" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m15 18-6-6 6-6" /> </svg></button>
+        <button type="button" class="btn btn--small" id="certNext" aria-label="Next certificate"><svg aria-hidden="true" focusable="false" class="lucide lucide-chevron-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6" /> </svg></button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/verity-lexicon.js?v=20261114-labs1" defer></script>
+  <script src="assets/portfolio-lab.js?v=20261114-labs1" defer></script>
+  <script src="assets/site.js?v=20261215" defer></script>
+</body>
 </html>
