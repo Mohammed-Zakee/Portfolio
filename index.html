@@ -110,7 +110,7 @@
   <script>document.documentElement.classList.add("js")</script>
   <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site.css?v=20261215">
+  <link rel="stylesheet" href="assets/site.css?v=20261215b">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -129,7 +129,8 @@
       </ul>
     </nav>
     <p class="nav__clock" aria-label="Local time in Colombo"><span class="dot" aria-hidden="true"></span><span id="clock">Colombo</span></p>
-    <a class="btn btn--small" href="CV%20Official%202026.pdf" download>Résumé <svg aria-hidden="true" focusable="false" class="lucide lucide-arrow-down" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /> </svg></a>
+    <a class="btn btn--small magnetic" href="CV%20Official%202026.pdf" download>Résumé <svg aria-hidden="true" focusable="false" class="lucide lucide-arrow-down" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /> </svg></a>
+    <span class="nav__progress" aria-hidden="true"></span>
     <button class="nav__menu" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
   </header>
   <div class="mobile-menu" id="mobileMenu" hidden>
@@ -139,6 +140,7 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="top">
+      <div class="hero__aurora" aria-hidden="true"><span></span><span></span><span></span></div>
       <div class="hero__grid wrap">
         <div class="hero__copy">
           <p class="hero__intro load" style="--d:0">AI undergraduate at SLIIT and project lead in Sri Lankan fintech.</p>
@@ -146,8 +148,8 @@
           <p class="hero__text load" style="--d:2">I build practical AI and web products, and I spend the rest of my time on the people side of tech: partnerships, events and student communities.</p>
           <p class="status load" style="--d:3"><span class="status__dot" aria-hidden="true"></span>Open to AI/ML and fintech internships, in Sri Lanka or remote</p>
           <div class="hero__actions load" style="--d:4">
-            <a class="btn btn--primary" href="#contact">Get in touch</a>
-            <a class="btn" href="#work">See my work</a>
+            <a class="btn btn--primary magnetic" href="#contact">Get in touch</a>
+            <a class="btn magnetic" href="#work">See my work</a>
           </div>
         </div>
         <figure class="hero__portrait load" style="--d:1">
@@ -163,10 +165,10 @@
         <span class="hero__word" aria-hidden="true">Nowfal</span>
       </h1>
       <dl class="hero__facts wrap">
-        <div><dt>7+</dt><dd>university projects shipped</dd></div>
-        <div><dt>14</dt><dd>certificates, mostly AI and ML</dd></div>
-        <div><dt>3</dt><dd>current roles across fintech</dd></div>
-        <div><dt>4</dt><dd>languages: English, Sinhala, Tamil, Arabic</dd></div>
+        <div><dt data-count="7" data-suffix="+">7+</dt><dd>university projects shipped</dd></div>
+        <div><dt data-count="14">14</dt><dd>certificates, mostly AI and ML</dd></div>
+        <div><dt data-count="3">3</dt><dd>current roles across fintech</dd></div>
+        <div><dt data-count="4">4</dt><dd>languages: English, Sinhala, Tamil, Arabic</dd></div>
       </dl>
       <div class="ticker" aria-hidden="true">
         <div class="ticker__track">
@@ -179,13 +181,13 @@
     <!-- WORK -->
     <section class="section wrap" id="work" aria-labelledby="work-title">
       <header class="section__head">
-        <h2 id="work-title">Selected work</h2>
+        <h2 id="work-title" class="split">Selected work</h2>
         <p>Things I’ve built, solo and with teams. The first two you can try right here.</p>
       </header>
 
-      <article class="feature">
+      <article class="feature" data-reveal>
         <div class="feature__media">
-          <a href="case-studies/verity.html" class="shot" aria-label="Read the Verity case study">
+          <a href="case-studies/verity.html" class="shot" data-reveal aria-label="Read the Verity case study">
             <img src="assets/projects/verity-live.webp" alt="Verity’s live review analytics interface" width="1280" height="720" loading="lazy" decoding="async">
           </a>
         </div>
@@ -212,7 +214,7 @@
       </article>
 
       <div class="cards">
-        <article class="card card--signals">
+        <article class="card card--signals tilt" data-reveal style="--k:0">
           <p class="kicker">Experiment, AI × fintech</p>
           <h3>Transaction Signals</h3>
           <p>How many alerts are too many? A transparent anomaly baseline on 200 synthetic transactions. Drag the threshold and watch precision trade against recall.</p>
@@ -230,8 +232,8 @@
           <a class="textlink" href="case-studies/transaction-signals.html">Read the write-up</a>
         </article>
 
-        <article class="card">
-          <a class="shot" href="https://boarding-solution.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Boarding Solution live site">
+        <article class="card tilt" data-reveal>
+          <a class="shot" data-reveal href="https://boarding-solution.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Boarding Solution live site">
             <img src="assets/projects/boarding-live.webp" alt="Boarding Solution landing page" width="1265" height="712" loading="lazy" decoding="async">
           </a>
           <p class="kicker">Solo project, web</p>
@@ -244,8 +246,8 @@
           </div>
         </article>
 
-        <article class="card">
-          <a class="shot" href="https://q-domains-fko5.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open QDomains live site">
+        <article class="card tilt" data-reveal>
+          <a class="shot" data-reveal href="https://q-domains-fko5.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open QDomains live site">
             <img src="assets/projects/qdomains-live.webp" alt="QDomains marketplace interface" width="1274" height="717" loading="lazy" decoding="async">
           </a>
           <p class="kicker">Solo project, web</p>
@@ -270,22 +272,22 @@
           <li><span class="index__name">Project Phoenix</span><span class="index__desc">University car rental web application.</span><span class="index__tag">Web, university</span><a class="index__link" href="https://github.com/Mohammed-Zakee/Project-Phoenix" target="_blank" rel="noopener noreferrer">Source</a></li>
           <li><span class="index__name">Golden Palm Hotel</span><span class="index__desc">University hotel reservation system.</span><span class="index__tag">Web, university</span><a class="index__link" href="https://github.com/Mohammed-Zakee/Golden-Palm-Hotel-Reservation-System" target="_blank" rel="noopener noreferrer">Source</a></li>
         </ul>
-        <p class="award"><svg aria-hidden="true" focusable="false" class="lucide lucide-trophy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /> <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /> <path d="M4 22h16" /> <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" /> <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" /> <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /> </svg> With team NetRunners, I won at Intellicon ’25 and the Microsoft Mini Hackathon.</p>
+        <p class="award" data-reveal><svg aria-hidden="true" focusable="false" class="lucide lucide-trophy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /> <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /> <path d="M4 22h16" /> <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" /> <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" /> <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /> </svg> With team NetRunners, I won at Intellicon ’25 and the Microsoft Mini Hackathon.</p>
       </div>
     </section>
 
     <!-- ABOUT -->
     <section class="section wrap about" id="about" aria-labelledby="about-title">
       <header class="section__head">
-        <h2 id="about-title">About</h2>
+        <h2 id="about-title" class="split">About</h2>
       </header>
       <div class="about__grid">
         <div class="about__story">
-          <p class="lead">I’m Mohammed Zakee, also known as Zakee Nowfal. I study artificial intelligence at SLIIT, and I like the problems where code meets people.</p>
+          <p class="lead" data-reveal>I’m Mohammed Zakee, also known as Zakee Nowfal. I study artificial intelligence at SLIIT, and I like the problems where code meets people.</p>
           <p>Most weeks I split my time between building things and bringing people together: shipping AI and web projects, building fintech partnerships at Fintech Digital, and leading projects for the Fintech Association of Sri Lanka. I grew up between Jeddah and Colombo, which is part of why I enjoy working across teams and languages.</p>
           <button class="btn" type="button" data-video="assets/zakee-introduction.mp4" data-captions="assets/zakee-introduction.vtt" data-title="Meet Zakee in 40 seconds"><svg aria-hidden="true" focusable="false" class="lucide lucide-play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <polygon points="6 3 20 12 6 21 6 3" /> </svg> Watch my 40-second intro</button>
         </div>
-        <dl class="facts">
+        <dl class="facts" data-reveal style="--k:2">
           <div><dt>Studying</dt><dd>BSc (Hons) in Information Technology, specializing in Artificial Intelligence, SLIIT Malabe. Year 3.</dd></div>
           <div><dt>Before that</dt><dd>Sri Lankan International School, Jeddah, Saudi Arabia.</dd></div>
           <div><dt>Languages I code in</dt><dd>Python, JavaScript, Java, SQL, C++</dd></div>
@@ -298,7 +300,7 @@
     <!-- EXPERIENCE -->
     <section class="section wrap" id="experience" aria-labelledby="exp-title">
       <header class="section__head">
-        <h2 id="exp-title">Experience</h2>
+        <h2 id="exp-title" class="split">Experience</h2>
         <p>Three current roles alongside university, all in fintech.</p>
       </header>
       <ol class="timeline">
@@ -328,30 +330,30 @@
     <!-- COMMUNITY -->
     <section class="section wrap" id="community" aria-labelledby="com-title">
       <header class="section__head">
-        <h2 id="com-title">Community</h2>
+        <h2 id="com-title" class="split">Community</h2>
         <p>Where I organize, volunteer and handle the money.</p>
       </header>
       <div class="orgs">
-        <article class="org org--wide">
+        <article data-reveal class="tilt org org--wide">
           <h3>IEEE Student Branch of SLIIT</h3>
           <p class="org__role">Assistant Treasurer, 2026/27</p>
           <ul class="chips"><li>TransitionX 2026, finance lead</li><li>LeadSpring 2025, logistics lead</li><li>CellSpell 2025, program co-lead</li><li>RoboMesh 2025, finance team</li></ul>
         </article>
-        <article class="org">
+        <article data-reveal class="tilt org">
           <h3>Faculty of Computing Student Community</h3>
           <p class="org__role">Committee member</p>
           <ul class="chips"><li>Wiramaya 2026</li><li>Blood Donation 2026</li><li>Wasantha Muduwora 2026</li><li>SLIIT Bash 2026</li></ul>
         </article>
-        <article class="org">
+        <article data-reveal class="tilt org">
           <h3>Student Interactive Society</h3>
           <p class="org__role">Volunteer and event crew</p>
           <ul class="chips"><li>Euphoria 2025</li><li>ODYSSEY 2024</li></ul>
         </article>
-        <article class="org">
+        <article data-reveal class="tilt org">
           <h3>SDG Sprints 2026</h3>
           <p class="org__role">University ambassador</p>
         </article>
-        <article class="org">
+        <article data-reveal class="tilt org">
           <h3>United Nations</h3>
           <p class="org__role">Online volunteer</p>
         </article>
@@ -361,7 +363,7 @@
     <!-- CERTIFICATES -->
     <section class="section wrap" id="certificates" aria-labelledby="cert-title">
       <header class="section__head">
-        <h2 id="cert-title">Certificates</h2>
+        <h2 id="cert-title" class="split">Certificates</h2>
         <p>Fourteen courses and simulations. Click any one to see it full size.</p>
       </header>
       <div class="filters" role="group" aria-label="Filter certificates">
@@ -392,7 +394,7 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact__grid">
         <div class="contact__lead">
-          <h2 id="contact-title">Let’s build what’s next.</h2>
+          <h2 id="contact-title" class="split">Let’s build what’s next.</h2>
           <p>Hiring for an AI/ML or fintech internship, or have a project in mind? Send a note and I’ll reply within a couple of days.</p>
           <div class="email">
             <a href="mailto:mohammedzakee2006@gmail.com" class="email__link">mohammedzakee2006@gmail.com</a>
@@ -409,7 +411,7 @@
             <a class="btn" href="assets/Mohammed-Zakee-Project-Brief.pdf" download><svg aria-hidden="true" focusable="false" class="lucide lucide-file-down" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="M12 18v-6" /> <path d="m9 15 3 3 3-3" /> </svg> Project brief</a>
           </div>
         </div>
-        <form class="form" id="contactForm" action="https://formspree.io/f/xvonzpge" method="POST">
+        <form class="form" id="contactForm" data-reveal style="--k:2" action="https://formspree.io/f/xvonzpge" method="POST">
           <div class="form__row">
             <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="120" required></div>
             <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
@@ -461,6 +463,6 @@
 
   <script src="assets/verity-lexicon.js?v=20261114-labs1" defer></script>
   <script src="assets/portfolio-lab.js?v=20261114-labs1" defer></script>
-  <script src="assets/site.js?v=20261215" defer></script>
+  <script src="assets/site.js?v=20261215b" defer></script>
 </body>
 </html>
