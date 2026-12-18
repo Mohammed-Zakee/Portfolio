@@ -462,3 +462,15 @@ ul, ol { padding: 0; list-style: none; }
   .timeline::after { transform: none; }
   .tilt, .magnetic { transform: none !important; }
 }
+
+/* ---- AI/ML flagship cards (Dec 2026) ---- */
+.cards--ml { grid-template-columns: repeat(3, 1fr); margin: 0 0 20px; }
+.card--ml { padding: 26px 18px 24px; }
+.card--ml.card--wide { grid-column: span 2; background: linear-gradient(140deg, var(--night-3), var(--night-2) 60%); }
+.card--ml .metric { display: flex; align-items: baseline; gap: 12px; margin-inline: 8px; padding: 10px 0 12px; border-bottom: 1px solid var(--line); }
+.card--ml .metric strong { font: 600 var(--step-3)/1 var(--display); letter-spacing: -0.03em; color: var(--lilac); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.card--ml .metric span { color: var(--mute); font-size: 0.875rem; line-height: 1.35; }
+.card--ml .stack { margin-inline: 8px; }
+.card--wide > p:not(.kicker):not(.stack):not(.metric) { max-width: 62ch; }
+@media (max-width: 1000px) { .cards--ml { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 680px) { .cards--ml { grid-template-columns: 1fr; } .card--ml.card--wide { grid-column: auto; } }
