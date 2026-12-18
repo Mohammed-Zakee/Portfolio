@@ -229,7 +229,15 @@
   // Split headings into letters for the blur-stagger.
   $$('.split').forEach(h => {
     const text = h.textContent; h.setAttribute('aria-label', text); h.textContent = '';
-    [...text].forEach((c, i) => { const s = document.createElement('span'); s.className = 'ch2'; s.textContent = c; s.style.setProperty('--i', i); s.setAttribute('aria-hidden', 'true'); h.appendChild(s); });
+    // Letters are grouped per word so a heading only wraps between words, never mid-word.
+    let i = 0;
+    text.split(/(\s+)/).forEach(part => {
+      if (!part) return;
+      if (/^\s+$/.test(part)) { h.appendChild(document.createTextNode(' ')); i += part.length; return; }
+      const w = document.createElement('span'); w.className = 'word2'; w.setAttribute('aria-hidden', 'true');
+      [...part].forEach(c => { const s = document.createElement('span'); s.className = 'ch2'; s.textContent = c; s.style.setProperty('--i', i++); w.appendChild(s); });
+      h.appendChild(w);
+    });
   });
 
   const reveal = $$('[data-reveal], .split');

@@ -38,7 +38,7 @@ Open `index.html` in a browser, or run `python -m http.server 8080` in this fold
 - Dedicated Verity and Smart Greenhouse case studies covering the problem, implementation, trade-offs, evidence, limitations, and next steps.
 - Skill-to-project evidence links and a visible CV-backed team achievement.
 - Education, work history, courses, and volunteer details updated from the supplied official 2026 CV.
-- The only current resume is `Mohammed-Zakee-Nowfal-CV.pdf` (final CV, Dec 2026); all download links point to it.
+- The only current resume is `Mohammed-Zakee-Nowfal-CV.pdf` (final CV, 19 Dec 2026); all download links point to it with a `?v=` query so browsers fetch the new copy. The project brief is `assets/Mohammed-Zakee-Project-Brief.pdf`.
 - Additional public projects are linked in the expandable projects section.
 - Project descriptions use the CV and reviewed source files; QDomains is explicitly a prototype with simulated availability.
 - Follow-up evidence and testimonial-request wording are recorded in `docs/portfolio-evidence.md`.

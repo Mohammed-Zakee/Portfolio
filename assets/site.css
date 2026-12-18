@@ -422,6 +422,7 @@ ul, ol { padding: 0; list-style: none; }
 .magnetic.is-pulling { transition: transform 0.15s ease-out, background-color 0.25s, border-color 0.25s, color 0.25s; }
 
 /* Blur + stagger: headings resolve letter by letter when they scroll in */
+.split .word2 { display: inline-block; white-space: nowrap; }
 .split .ch2 { display: inline-block; white-space: pre; }
 .js .split .ch2 { opacity: 0; filter: blur(12px); transform: translateY(0.35em); }
 .js .split.in .ch2 { opacity: 1; filter: none; transform: none; transition: opacity 0.7s var(--ease), filter 0.9s var(--ease), transform 0.9s var(--ease); transition-delay: calc(var(--i) * 28ms); }
