@@ -1,0 +1,25 @@
+name: Site checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lab behaviour tests
+        run: node tests/portfolio-lab.test.cjs
+      - name: Local links, assets and anchors
+        run: node tests/check-links.mjs
+      - name: JavaScript syntax
+        run: for f in assets/*.js; do node --check "$f"; done
