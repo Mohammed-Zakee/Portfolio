@@ -1,0 +1,180 @@
+@font-face{font-family:'Yaldevi';font-weight:400;font-display:swap;src:url(/a/yaldevi-400-la.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Yaldevi';font-weight:400;font-display:swap;src:url(/a/yaldevi-400-si.woff2) format('woff2');unicode-range:U+0D80-0DFF,U+200C-200D}
+@font-face{font-family:'Yaldevi';font-weight:600;font-display:swap;src:url(/a/yaldevi-600-la.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Yaldevi';font-weight:600;font-display:swap;src:url(/a/yaldevi-600-si.woff2) format('woff2');unicode-range:U+0D80-0DFF,U+200C-200D}
+@font-face{font-family:'Yaldevi';font-weight:700;font-display:swap;src:url(/a/yaldevi-700-la.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Yaldevi';font-weight:700;font-display:swap;src:url(/a/yaldevi-700-si.woff2) format('woff2');unicode-range:U+0D80-0DFF,U+200C-200D}
+@font-face{font-family:'Stick No Bills';font-weight:800;font-display:swap;src:url(/a/sticknobills-800-la.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Stick No Bills';font-weight:800;font-display:swap;src:url(/a/sticknobills-800-si.woff2) format('woff2');unicode-range:U+0D80-0DFF,U+200C-200D}
+@font-face{font-family:'Kalam';font-weight:400;font-display:swap;src:url(/a/kalam-400-la.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Noto Sans Tamil';font-weight:400;font-display:swap;src:url(/a/notosanstamil-400-ta.woff2) format('woff2');unicode-range:U+0B80-0BFF}
+@font-face{font-family:'Noto Sans Tamil';font-weight:700;font-display:swap;src:url(/a/notosanstamil-700-ta.woff2) format('woff2');unicode-range:U+0B80-0BFF}
+@font-face{font-family:'Anek Tamil';font-weight:100 800;font-stretch:75% 125%;font-display:swap;src:url(/a/anek-ta.woff2) format('woff2');unicode-range:U+0B80-0BFF,U+200C-200D}
+:root{--bg:#f6d94c;--ink:#1b1a2e;--soft:#fff0a3;--rule:#1b1a2e;--band:#1b1a2e;--bandink:#f6d94c;--bandtext:#fff;--key:#1b1a2e;--keyt:#fff;--focus:#1f3fa8;--c1:#f3a3b5;--c2:#fffdf6;color-scheme:light}
+[data-theme=white]{--bg:#fff;--soft:#f1f1f6;--c1:#f3a3b5;--c2:#f6d94c}
+[data-theme=pink]{--bg:#f3a3b5;--soft:#fbd3dc;--bandink:#f3a3b5;--c1:#f6d94c;--c2:#fff}
+[data-theme=night]{--bg:#1d1a33;--ink:#f4efff;--soft:#2c2849;--rule:#f4efff;--band:#f6d94c;--bandink:#1b1a2e;--bandtext:#1b1a2e;--key:#f6d94c;--keyt:#1b1a2e;--focus:#f3a3b5;--c1:#f3a3b5;--c2:#f6d94c;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 Yaldevi,"Noto Sans Tamil",system-ui,sans-serif;overflow-x:clip;transition:background-color .25s,color .25s}
+body:lang(ta){font-size:17px;line-height:1.65}
+h1,h2,.d{font-family:"Stick No Bills","Anek Tamil",sans-serif;font-weight:800;line-height:.96;margin:0;font-stretch:75%;text-wrap:balance}
+body:lang(ta) :is(h1,h2,.d){line-height:1.12}
+body:lang(si) :is(h1,h2,.d){line-height:1.14}
+h2{font-size:clamp(42px,6vw,78px);max-width:15ch}
+body:not(:lang(en)) h2{font-size:clamp(33px,4.3vw,56px);max-width:19ch}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.18em}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding:clamp(64px,9vw,120px) 0;position:relative}
+.tear{border-top:4px dotted color-mix(in srgb,var(--rule) 45%,transparent)}
+button,input,textarea{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:11px 22px;border:3px solid var(--ink);border-radius:3px;background:none;font-weight:700;cursor:pointer;text-decoration:none;text-align:center;line-height:1.25}
+.btn.k{background:var(--key);border-color:var(--key);color:var(--keyt)}
+.btn:active{transform:translateY(2px)}
+@media(hover:hover){.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}.btn.k:hover{background:var(--c1);border-color:var(--c1);color:#1b1a2e}}
+:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;z-index:9;background:var(--ink);color:var(--bg);padding:10px 16px}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+header{padding:20px 0}
+header .w{display:flex;align-items:center;gap:14px 30px;flex-wrap:wrap}
+.logo{font:800 30px/1 "Stick No Bills",sans-serif;border:3px solid;padding:7px 10px 5px;transform:rotate(-2deg);text-decoration:none;flex:none}
+nav{display:flex;gap:4px 22px;flex:1;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;padding:10px 0;font-size:17px}
+@media(hover:hover){nav a:hover{text-decoration:underline;text-decoration-thickness:3px}}
+body:lang(ta) nav{column-gap:18px}
+body:lang(ta) nav a{font-size:15px}
+.lang{display:flex}
+.lang a{padding:10px 11px;text-decoration:none;font-weight:600;font-size:16px;line-height:1.4}
+.lang a[aria-current]{background:var(--ink);color:var(--bg)}
+.themes{display:flex}
+.themes button{width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center;margin-left:-8px}
+.themes i{width:26px;height:32px;border:2.5px solid #1b1a2e;outline:1.5px solid #ffffff99;transform:rotate(var(--r));transition:transform .2s}
+.themes button[aria-pressed=true] i{transform:translateY(-7px) scale(1.1)}
+.hero{padding:clamp(22px,4vw,56px) 0 clamp(64px,8vw,110px)}
+.hg{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);gap:clamp(30px,5vw,76px);align-items:start}
+h1{font-size:clamp(76px,8.6vw,118px);white-space:nowrap}
+body:lang(si) h1{font-size:clamp(60px,6.6vw,92px)}
+body:lang(ta) h1{font-size:clamp(56px,6.4vw,88px)}
+h1 span{display:block}
+.lead{font-size:clamp(19px,1.8vw,23px);line-height:1.45;margin:26px 0 30px;max-width:36em}
+.ask{font-weight:700;font-size:22px;margin-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.res{margin-top:22px;font-size:19px;font-weight:600;max-width:34em}
+.res .btn{margin-top:16px}
+.book{position:relative;margin:8px 26px 26px 0}
+.sheet{position:relative;background:#fffef9;color:#1b1a2e;padding:30px 26px 96px;box-shadow:11px 11px 0 -1px var(--c1),12px 12px 0 #1b1a2e44,22px 22px 0 -1px var(--c2),23px 23px 0 #1b1a2e44}
+.sheet:before{content:"";position:absolute;inset:11px 0 auto;border-top:3px dotted #1b1a2e55}
+.sh{display:flex;justify-content:space-between;gap:12px;align-items:end;border-bottom:2.5px solid;padding-bottom:8px;font-weight:700;font-size:20px;line-height:1.2}
+.sh i{font:800 25px/1 "Stick No Bills";color:#c9252d;white-space:nowrap}
+.ln{display:grid;grid-template-columns:9.4em 1fr;gap:12px;align-items:end;border-bottom:1.5px solid #1f3fa838;min-height:42px;padding:6px 0 4px;font-size:15px;line-height:1.25}
+.ln b{font:400 20px/1.15 Kalam,"Yaldevi","Noto Sans Tamil",cursive;color:#1f3fa8;clip-path:inset(-20% 100% -20% 0)}
+body:not(:lang(en)) .ln b{font-size:17px;line-height:1.3}
+.ln b.on{clip-path:inset(-20% 0 -20% 0);transition:clip-path .42s linear}
+.stamp{position:absolute;right:12px;bottom:14px;font-size:clamp(46px,5.4vw,68px);line-height:1;border:7px solid;border-radius:5px;padding:12px 18px 8px;color:#1f7a3d;transform:rotate(-9deg);opacity:0;pointer-events:none;background:#fffef9d9;max-width:88%;text-align:center}
+body:not(:lang(en)) .stamp{font-size:clamp(28px,3.4vw,42px)}
+body:lang(ta) .stamp:not(.bad){font-size:clamp(24px,2.5vw,31px)}
+.stamp.bad{color:#c9252d;bottom:36%;right:18%}
+.stamp.go{animation:st .24s cubic-bezier(.3,0,.8,.4) forwards}
+@keyframes st{from{opacity:0;transform:rotate(4deg) scale(2.6)}60%{opacity:1}to{opacity:.95;transform:rotate(-9deg) scale(1)}}
+.shake{animation:sk .22s .22s}
+@keyframes sk{25%{transform:translate(5px,-3px)}50%{transform:translate(-5px,4px)}75%{transform:translate(3px,2px)}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(34px,6vw,90px);align-items:start;margin-top:44px}
+.sub{font-size:21px;margin-top:16px}
+fieldset{border:0;margin:0 0 24px;padding:0}
+legend,.f>span{font-weight:700;padding:0;margin-bottom:8px;display:block}
+.seg{display:grid;grid-template-columns:1fr 1fr}
+.seg label{position:relative}
+.seg input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;margin:0}
+.seg span{display:grid;place-items:center;height:100%;min-height:54px;border:3px solid var(--ink);padding:8px 10px;text-align:center;line-height:1.2;font-weight:600}
+.seg label+label span{border-left:0}
+.seg input:checked+span{background:var(--ink);color:var(--bg)}
+.seg input:focus-visible+span{outline:4px solid var(--focus);outline-offset:3px}
+.f{display:block;margin-bottom:22px}
+.f input,.f textarea{width:100%;min-height:54px;border:3px solid var(--ink);border-radius:3px;background:var(--soft);padding:10px 14px;font-size:19px}
+.f textarea{min-height:110px;resize:vertical}
+input[type=range]{width:100%;height:44px;accent-color:var(--ink);cursor:pointer;margin:0 0 16px}
+.ver{min-height:300px}
+.ver .d{font-size:clamp(56px,7.2vw,98px);border:9px solid;border-radius:5px;padding:20px 24px 12px;display:inline-block;transform:rotate(-3deg);max-width:100%;background:#fffef9}
+body:not(:lang(en)) .ver .d{font-size:clamp(36px,4.6vw,60px)}
+.ver.yes .d{color:#c9252d}
+.ver.no .d{color:#1f7a3d}
+.ver p{margin-top:26px;font-size:20px;font-weight:600;max-width:32em}
+.ver small,.n{display:block;font-size:16px;line-height:1.5;margin-top:14px;font-weight:400}
+.hit .d{animation:h .2s}
+@keyframes h{from{transform:rotate(5deg) scale(1.25)}}
+#meter{margin-top:28px}
+.bar{height:26px;border:3px solid var(--ink);position:relative;margin:2px 0 14px;background:var(--soft)}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+.bar u{position:absolute;top:-9px;bottom:-9px;width:5px;background:#c9252d;box-shadow:0 0 0 2px var(--bg)}
+.band{background:var(--band);color:var(--bandtext)}
+.band h2{color:var(--bandink)}
+.band .f input{background:none;border:4px solid var(--bandtext);font:800 clamp(38px,8.4vw,104px)/1 "Stick No Bills";padding:20px 18px 12px;letter-spacing:.02em;text-transform:uppercase}
+.band :focus-visible{outline-color:var(--c1)}
+.band .btn{border-color:var(--bandtext)}
+@media(hover:hover){.band .btn:hover{background:var(--bandtext);color:var(--band);border-color:var(--bandtext)}}
+.out{display:grid;grid-template-columns:auto auto 1fr;gap:14px 46px;align-items:end;min-height:132px;margin-top:6px}
+.out div span{display:block;font-size:16px}
+.out .d{font-size:clamp(34px,4.6vw,60px);line-height:1.1}
+.out .bd{justify-self:end;text-align:right}
+.out .bd .d{font-size:clamp(44px,6.6vw,88px);color:var(--bandink)}
+body:not(:lang(en)) .out .bd .d{font-size:clamp(34px,4.8vw,62px)}
+.err{font-weight:700;font-size:20px}
+.qa{margin:48px 0 0;border-top:4px solid var(--rule)}
+.qa div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px 60px;padding:24px 0;border-bottom:2px solid color-mix(in srgb,var(--rule) 35%,transparent)}
+.qa dt{font:400 clamp(25px,2.5vw,33px)/1.15 Kalam,"Yaldevi","Noto Sans Tamil",cursive}
+body:not(:lang(en)) .qa dt{font-size:clamp(21px,2vw,26px);font-weight:600;line-height:1.35}
+.qa dd{margin:0;font-size:19px}
+.pg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(34px,5vw,70px);align-items:center}
+.phs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.6vw,20px);align-items:start}
+.phs img{width:100%;height:auto;border:clamp(4px,.7vw,9px) solid #1b1a2e;border-radius:clamp(12px,2vw,24px);display:block}
+.phs img:nth-child(2){margin-top:46px}
+.phs img:nth-child(3){margin-top:92px}
+[data-theme=night] .phs img{border-color:#0a0914}
+.vid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(34px,6vw,90px);align-items:center}
+.v{position:relative;aspect-ratio:9/16;background:#1b1a2e}
+.v video{width:100%;height:100%;display:block;object-fit:cover}
+.v button{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.v button span{background:#f6d94c;color:#1b1a2e;font-weight:700;padding:14px 22px;border-radius:3px;margin-top:135%}
+.lim{margin:44px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:34px clamp(34px,6vw,90px);padding:0;list-style:none}
+.lim b{display:block;font-size:24px;line-height:1.25;margin-bottom:6px}
+.pil{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(34px,6vw,90px)}
+.pil h2{font-size:clamp(64px,9.6vw,136px)}
+body:not(:lang(en)) .pil h2{font-size:clamp(42px,5.6vw,76px)}
+.pil .ph{margin-top:34px;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 46%;display:block}
+.end{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(34px,6vw,90px);align-items:end}
+.end .d{font-size:clamp(44px,6vw,80px)}
+.who b{font-size:24px}
+.who p{margin-top:8px}
+footer{padding:44px 0 60px;font-size:16px}
+footer p{max-width:86ch;margin-bottom:14px}
+footer .row{gap:8px 26px;margin-bottom:24px;font-weight:600}
+@media(max-width:899px){
+body{font-size:17px}
+h1{font-size:min(15.6vw,96px)}
+body:lang(si) h1,body:lang(ta) h1{font-size:min(12.6vw,84px)}
+header{padding:14px 0 6px}
+header .w{gap:8px 12px}
+nav{order:5;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;gap:20px;scrollbar-width:none}
+nav a{white-space:nowrap;font-size:16px;flex:none}
+.lang{margin-left:auto}
+.lang a{padding:10px 8px;font-size:15px}
+.themes{order:4;margin-left:auto}
+.hg,.two,.pg,.vid,.pil,.end,.lim,.qa div{grid-template-columns:minmax(0,1fr)}
+.lead{margin:20px 0 24px}
+.out{grid-template-columns:1fr 1fr}
+.out .bd{grid-column:1/-1;justify-self:start;text-align:left;order:-1}
+.v{max-width:340px}
+.ver{min-height:250px}
+.ln{grid-template-columns:8.2em 1fr}
+.book{margin-right:22px}
+}
+@media(max-width:420px){
+.logo{font-size:25px}
+.lang a{padding-inline:7px}
+.sheet{padding-inline:16px}
+.row .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){*,*:before{animation-duration:.01ms!important;animation-delay:0s!important;transition:none!important}html{scroll-behavior:auto}}

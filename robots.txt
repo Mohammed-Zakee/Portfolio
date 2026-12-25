@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://niyama-app.vercel.app/sitemap.xml
