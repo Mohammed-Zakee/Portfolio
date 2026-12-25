@@ -3,17 +3,20 @@ const $ = i => document.getElementById(i), T = window.L, R = document.documentEl
 const save = (k, v) => { try { localStorage.setItem(k, v) } catch {} };
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-// Theme: the four copies of the bill book
-function setTheme(t, keep) {
-  R.dataset.theme = t;
+// Theme: every page is its own copy of the bill book, unless the visitor picks one colour
+const pick = t => {
+  R.dataset.theme = t === 'auto' ? R.dataset.own : t;
   document.querySelectorAll('[data-t]').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t));
   document.querySelector('meta[name=theme-color]').content = getComputedStyle(R).getPropertyValue('--bg').trim();
-  if (keep) save('niyama-theme', t);
-}
-setTheme(R.dataset.theme || 'yellow');
-document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => setTheme(b.dataset.t, true));
-document.querySelectorAll('.lang a').forEach(a => a.addEventListener('click', () => { if (location.hash) a.hash = location.hash }));
+};
+let copy = 'auto'; try { copy = localStorage.getItem('niyama-copy') || 'auto' } catch {}
+pick(copy);
+document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { pick(b.dataset.t); save('niyama-copy', b.dataset.t) });
+const mb = $('mb'), menu = $('menu'), toggle = o => { menu.hidden = !o; mb.setAttribute('aria-expanded', o); mb.querySelector('b').textContent = o ? T.close : T.menu };
+mb.onclick = () => toggle(menu.hidden);
+addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { toggle(false); mb.focus() } });
 
+if ($('book')) {
 // Opening choice
 const lines = [...document.querySelectorAll('.ln b')], stamp = $('stamp'), book = $('book');
 let run = 0;
@@ -40,7 +43,9 @@ function choose(k) {
 }
 $('ba').onclick = () => choose('a');
 $('bb').onclick = $('again').onclick = () => choose('b');
+}
 
+if ($('sale')) {
 // Does this sale need a file?
 const F = $('sale'), sym = { en: 'Rs ', si: 'රු. ', ta: 'ரூ. ' }[T.code], fmt = n => sym + Math.round(n).toLocaleString('en-US'), MAX = 1e7;
 let last = '';
@@ -60,7 +65,9 @@ $('amt').oninput = () => { const n = +$('amt').value.replace(/[^\d]/g, ''); $('a
 F.addEventListener('input', e => { if (!['amt', 'rng'].includes(e.target.id)) sale() });
 F.onsubmit = e => e.preventDefault();
 sale();
+}
 
+if ($('nicin')) {
 // ID number. Runs here only; nothing is sent or stored.
 const nic = $('nicin');
 function read() {
@@ -69,16 +76,23 @@ function read() {
   if (!r.ok) { $('nerr').textContent = r.reason === 'date' ? T.nd : T.nf; return }
   const old = s.length === 10, [Y, M, D] = r.dob.split('-').map(Number), m = T.months[M - 1];
   $('ny').textContent = old ? s.slice(0, 2) : s.slice(0, 4); $('nd').textContent = old ? s.slice(2, 5) : s.slice(4, 7);
+  const was = $('nb').textContent;
   $('nb').textContent = T.code === 'en' ? `${D} ${m} ${Y}` : `${Y} ${m} ${D}`;
+  $('cy').textContent = Y; $('cd').textContent = D; $('cm').textContent = m;
+  const c = $('cal'); if (was !== $('nb').textContent) { c.classList.remove('flip'); void c.offsetWidth; c.classList.add('flip') }
 }
 nic.oninput = read; read();
 $('share').onclick = async () => {
-  const u = location.origin + T.path + '#nic';
+  const u = location.origin + T.path + 'id/';
   try { await navigator.clipboard.writeText(u); $('share').textContent = T.copied; setTimeout(() => $('share').textContent = T.nshare, 2200) } catch { prompt(T.nshare, u) }
 };
+}
 
+if ($('play')) {
 $('play').onclick = () => { const v = $('vid'); v.controls = true; v.play(); $('play').hidden = true };
+}
 
+if ($('pf')) {
 // Pilot message: copied for the visitor to paste into Instagram
 $('pf').onsubmit = e => {
   e.preventDefault();
@@ -90,10 +104,11 @@ $('pf').onsubmit = e => {
   navigator.clipboard ? navigator.clipboard.writeText(text).then(ok, bad) : bad();
   window.open('https://ig.me/m/niyama.app', '_blank', 'noopener');
 };
+}
 
 // Public email, only when the owner has set one
-if (window.CONTACT) ['em', 'em2'].forEach(i => { $(i).href = 'mailto:' + window.CONTACT; $(i).hidden = false });
+if (window.CONTACT) ['em', 'em2'].filter($).forEach(i => { $(i).href = 'mailto:' + window.CONTACT; $(i).hidden = false });
 
 const left = Math.ceil((new Date('2027-03-01T00:00:00+05:30') - Date.now()) / 864e5);
-$('days').textContent = left > 0 ? T.dl.replace('{d}', left) : T.dz;
+if ($('days')) $('days').textContent = left > 0 ? T.dl.replace('{d}', left) : T.dz;
 })();

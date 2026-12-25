@@ -34,5 +34,6 @@
  "framework": null,
  "installCommand": "",
  "buildCommand": "node set-contact.mjs",
- "outputDirectory": "."
+ "outputDirectory": ".",
+ "trailingSlash": true
 }
